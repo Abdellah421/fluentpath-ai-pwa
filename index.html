@@ -1,0 +1,1312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#101b3c">
+<meta name="description" content="FluentPath AI — learn English from A1 to C2 with an adaptive placement test, lessons and a personal tutor. Progress is saved on your device and the app works offline after the first visit.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FluentPath">
+<link rel="manifest" href="data:application/json;base64,ewogICAgImJhY2tncm91bmRfY29sb3IiOiAiIzEwMWIzYyIsCiAgICAiY2F0ZWdvcmllcyI6IFsKICAgICAgICAiZWR1Y2F0aW9uIgogICAgXSwKICAgICJkZXNjcmlwdGlvbiI6ICJMZWFybiBFbmdsaXNoIGZyb20gQTEgdG8gQzIgd2l0aCBhbiBhZGFwdGl2ZSBwbGFjZW1lbnQgdGVzdCwgbGVzc29ucywgc3BlYWtpbmcgcHJhY3RpY2UgYW5kIGEgcGVyc29uYWwgdHV0b3IuIFByb2dyZXNzIGlzIHNhdmVkIG9uIHlvdXIgZGV2aWNlLiIsCiAgICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAgICJpY29ucyI6IFsKICAgICAgICB7CiAgICAgICAgICAgICJwdXJwb3NlIjogImFueSIsCiAgICAgICAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgICAgICAgInNyYyI6ICJpY29uLTE5Mi5wbmciLAogICAgICAgICAgICAidHlwZSI6ICJpbWFnZS9wbmciCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJwdXJwb3NlIjogImFueSIsCiAgICAgICAgICAgICJzaXplcyI6ICI1MTJ4NTEyIiwKICAgICAgICAgICAgInNyYyI6ICJpY29uLTUxMi5wbmciLAogICAgICAgICAgICAidHlwZSI6ICJpbWFnZS9wbmciCiAgICAgICAgfQogICAgXSwKICAgICJpZCI6ICIuLi8iLAogICAgImxhbmciOiAiZW4iLAogICAgIm5hbWUiOiAiRmx1ZW50UGF0aCBBSSIsCiAgICAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLAogICAgInNjb3BlIjogIi4uLyIsCiAgICAic2hvcnRfbmFtZSI6ICJGbHVlbnRQYXRoIiwKICAgICJzdGFydF91cmwiOiAiLi4vIiwKICAgICJ0aGVtZV9jb2xvciI6ICIjMTAxYjNjIgp9Cg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD90lEQVR4nO3dMVLbQBiGYZNJQwc1HAWKNLkFt6BLnY5bcIs0KbgKPSVtCs8wTLBla79dybt+ntLYwjN+59dasuWLq5u7DZT6tvYToG8CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIvJ97SdAK2+vL19vvL69r/tfLvxm6mB2dvNVrZIENI4j0/ksz8gaaBAF9RQ/6jMTqHt5BJtgFJlAfatST7IdARERUMdqjZ9kawLqVd16irfpQOKwvq6LWzRnAnXpYAo731Ud81ZrbmQmUHO/fvxZ8t9NV7L9a8VRZAK1tXA9yxNQQ43qeXy+3PenI48HTt9t1nwSUCvLz55ZR5NrnUwVEBEBNTH80ueDgIgIiIiAiAioP08P7ztvn/X2e+LOs96gCWgoRzbkSDSnwrmw1fz++7P8sbd7p8j29n27obKzsBNMoDHtDKXFxzlMoF5d395PB7HMt3xMoI7V/Zpp2dYERERAfas1hIq3Yw3UvfBDhmGCJtAgyjrIB5gJNI5Zo6jWvk9Ao/koY5nrAwloWNVb2ckaiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIjPa1nvO5QPOJGGoCqWd54wSknlUMEpB61jJIQKxlhICMnxWNEBArEhARAa0jucr4SRHQCoapZyOg5Y1Uz2a8UxmnbLB0ts4loCFfvFNgF0ZEQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEGn6kdd8PmC/za8Iso35AB3/4/uMOShpA5V3YwXqK78xpqjaBymrYPsoo6ledCRTOEqOoXxUCqvLya6hTaUAVX3gN9chxICLRIvrgzPi6Op5+yNvriwV1X8onUEE9+26ctVlOSpMj0dOVbP86EYprHnbEGohIYUAT8+PIRczE3R6fL0ueE2uoPIFmLYGtlwdgF0ZEQEQERERARM4iIFfYbGf8D5Spp6nCgCbegR+ZxcTdnh7eS57TLuppbdjrREtnGRdXN3dljyw7mZo8kBNUvgYqO6+unsGUT6Ctugth9XTnLN7G004aUMWZYfz0qMIEqvLCq6dTdXZh4cuvnn6li+j/zF1TS6d3PlBGpPIE+szlXc5Bw4A4B44DEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQER+QdekOR+QbWQhgAAAABJRU5ErkJggg==">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD90lEQVR4nO3dMVLbQBiGYZNJQwc1HAWKNLkFt6BLnY5bcIs0KbgKPSVtCs8wTLBla79dybt+ntLYwjN+59dasuWLq5u7DZT6tvYToG8CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIvJ97SdAK2+vL19vvL69r/tfLvxm6mB2dvNVrZIENI4j0/ksz8gaaBAF9RQ/6jMTqHt5BJtgFJlAfatST7IdARERUMdqjZ9kawLqVd16irfpQOKwvq6LWzRnAnXpYAo731Ud81ZrbmQmUHO/fvxZ8t9NV7L9a8VRZAK1tXA9yxNQQ43qeXy+3PenI48HTt9t1nwSUCvLz55ZR5NrnUwVEBEBNTH80ueDgIgIiIiAiAioP08P7ztvn/X2e+LOs96gCWgoRzbkSDSnwrmw1fz++7P8sbd7p8j29n27obKzsBNMoDHtDKXFxzlMoF5d395PB7HMt3xMoI7V/Zpp2dYERERAfas1hIq3Yw3UvfBDhmGCJtAgyjrIB5gJNI5Zo6jWvk9Ao/koY5nrAwloWNVb2ckaiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIjPa1nvO5QPOJGGoCqWd54wSknlUMEpB61jJIQKxlhICMnxWNEBArEhARAa0jucr4SRHQCoapZyOg5Y1Uz2a8UxmnbLB0ts4loCFfvFNgF0ZEQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEGn6kdd8PmC/za8Iso35AB3/4/uMOShpA5V3YwXqK78xpqjaBymrYPsoo6ledCRTOEqOoXxUCqvLya6hTaUAVX3gN9chxICLRIvrgzPi6Op5+yNvriwV1X8onUEE9+26ctVlOSpMj0dOVbP86EYprHnbEGohIYUAT8+PIRczE3R6fL0ueE2uoPIFmLYGtlwdgF0ZEQEQERERARM4iIFfYbGf8D5Spp6nCgCbegR+ZxcTdnh7eS57TLuppbdjrREtnGRdXN3dljyw7mZo8kBNUvgYqO6+unsGUT6Ctugth9XTnLN7G004aUMWZYfz0qMIEqvLCq6dTdXZh4cuvnn6li+j/zF1TS6d3PlBGpPIE+szlXc5Bw4A4B44DEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQER+QdekOR+QbWQhgAAAABJRU5ErkJggg==">
+<title>FluentPath AI — Learn English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6fb; --surface:#ffffff; --surface2:#eef1f9; --ink:#101b3c; --muted:#5b6785;
+  --line:#dde3f0; --navy:#101b3c; --purple:#6d4bd8; --purple2:#8b5cf6; --teal:#0b9b84;
+  --amber:#e8930c; --red:#d64545; --green:#1d9d63; --chip:#ece7fd;
+  --shadow:0 10px 30px rgba(16,27,60,.08); --radius:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a0f22;--surface:#141c38;--surface2:#1b2547;--ink:#eef1fc;--muted:#a6b0cf;--line:#28335c;--chip:#2a2150;--shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+html[data-theme="dark"]{--bg:#0a0f22;--surface:#141c38;--surface2:#1b2547;--ink:#eef1fc;--muted:#a6b0cf;--line:#28335c;--chip:#2a2150;--shadow:0 10px 30px rgba(0,0,0,.35)}
+html[data-theme="light"]{--bg:#f4f6fb;--surface:#ffffff;--surface2:#eef1f9;--ink:#101b3c;--muted:#5b6785;--line:#dde3f0;--chip:#ece7fd;--shadow:0 10px 30px rgba(16,27,60,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+h1,h2,h3{font-family:Sora,"Plus Jakarta Sans",sans-serif;line-height:1.18;margin:0}
+button{font:inherit;cursor:pointer;min-height:44px}
+input,textarea,select{font:inherit;color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 18px 40px}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:9px;font-family:Sora,sans-serif;font-weight:800;font-size:17px;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:9px}
+.topbar .spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;min-height:36px}
+.icon-btn{background:var(--surface);border:1px solid var(--line);border-radius:12px;width:44px;height:44px;display:grid;place-items:center;font-size:18px;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 22px;font-weight:800;font-size:15px;background:var(--purple);color:#fff;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:hover{opacity:.92}.btn:active{transform:scale(.98)}
+.btn.secondary{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.teal{background:var(--teal)}
+.btn.small{padding:9px 16px;font-size:14px;border-radius:11px}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:16px}
+.grid2{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.muted{color:var(--muted)} .small{font-size:13px}
+.hero{background:linear-gradient(135deg,#101b3c 0%,#2a1e63 60%,#6d4bd8 130%);color:#fff;border-radius:26px;padding:34px 26px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(28px,5.4vw,44px);max-width:560px}
+.hero p{color:#ccd4f5;max-width:520px;font-size:17px}
+.hero .btn.secondary{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.hero-path{position:absolute;right:-10px;bottom:-6px;width:min(300px,55vw);opacity:.9;pointer-events:none}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;position:relative;z-index:1}
+.kicker{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--purple2)}
+.progress{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--teal));border-radius:999px;transition:width .4s}
+.option{display:block;width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:15px 17px;font-weight:600;color:var(--ink);margin:0 0 10px}
+.option:hover{border-color:var(--purple2)}
+.option.selected{border-color:var(--purple);background:var(--chip)}
+.option.correct{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--surface))}
+.option.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--surface))}
+.option:disabled{cursor:default;opacity:1}
+.feedback{border-radius:14px;padding:15px 17px;margin:14px 0;font-weight:600}
+.feedback.good{background:color-mix(in srgb,var(--green) 14%,var(--surface));border:1px solid var(--green)}
+.feedback.bad{background:color-mix(in srgb,var(--amber) 14%,var(--surface));border:1px solid var(--amber)}
+.stat-num{font-family:Sora,sans-serif;font-size:30px;font-weight:800}
+.stat-label{color:var(--muted);font-size:13px;font-weight:700}
+.path{display:flex;align-items:center;gap:0;flex-wrap:wrap;margin:14px 0}
+.path-node{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:52px}
+.path-dot{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--surface2);color:var(--muted);border:2px solid var(--line)}
+.path-node.current .path-dot{background:var(--purple);color:#fff;border-color:var(--purple);box-shadow:0 0 0 5px var(--chip)}
+.path-node.done .path-dot{background:var(--teal);color:#fff;border-color:var(--teal)}
+.path-line{flex:1;height:3px;background:var(--line);border-radius:2px;min-width:14px;margin-bottom:22px}
+.module-card{text-align:left;width:100%;color:var(--ink);display:flex;flex-direction:column;gap:6px}
+.module-card:hover{border-color:var(--purple2)}
+.module-ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:var(--chip)}
+.flashcard{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;cursor:pointer;width:100%;color:var(--ink)}
+.flash-word{font-family:Sora,sans-serif;font-size:36px;font-weight:800}
+textarea,input[type=text]{width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+textarea:focus,input:focus{outline:2px solid var(--purple2);border-color:transparent}
+.chat{display:flex;flex-direction:column;gap:10px;max-height:52vh;overflow-y:auto;padding:4px 2px}
+.bubble{max-width:86%;padding:12px 15px;border-radius:16px;white-space:pre-wrap;word-wrap:break-word}
+.bubble.me{align-self:flex-end;background:var(--purple);color:#fff;border-bottom-right-radius:5px}
+.bubble.tutor{align-self:flex-start;background:var(--surface2);border-bottom-left-radius:5px}
+.chat-row{display:flex;gap:9px;margin-top:12px}
+.chat-row input{flex:1}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--surface);border-top:1px solid var(--line);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.bottomnav-in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.nav-btn{background:none;border:0;color:var(--muted);font-size:11.5px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px 7px;min-height:56px}
+.nav-btn .nico{font-size:20px;line-height:1}
+.nav-btn.active{color:var(--purple)}
+.skill-row{display:grid;grid-template-columns:110px 1fr 44px;align-items:center;gap:12px;margin:10px 0}
+.badge{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13.5px;background:var(--surface)}
+.badge.earned{border-color:var(--amber);background:color-mix(in srgb,var(--amber) 13%,var(--surface))}
+.badge.locked{opacity:.5}
+.accent-card{text-align:left;width:100%;color:var(--ink)}
+.accent-card.selected{border-color:var(--purple);box-shadow:0 0 0 3px var(--chip)}
+.flag-chip{display:inline-grid;place-items:center;width:52px;height:38px;border-radius:9px;font-family:Sora,sans-serif;font-weight:800;color:#fff;font-size:16px}
+.flag-gb{background:linear-gradient(135deg,#012169 55%,#c8102e)}
+.flag-us{background:linear-gradient(135deg,#b22234 45%,#3c3b6e)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.between{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.passage{background:var(--surface2);border-radius:14px;padding:16px 18px;font-size:16.5px}
+.diff{display:grid;gap:12px}
+@media(min-width:700px){.diff{grid-template-columns:1fr 1fr}}
+.diff>div{border:1.5px solid var(--line);border-radius:14px;padding:15px}
+.diff .after{border-color:var(--teal)}
+ol.steps li{margin:9px 0}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--navy);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:50;box-shadow:var(--shadow);max-width:92vw;text-align:center}
+.hidden{display:none!important}
+.mission{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.mission:last-child{border-bottom:0}
+.lesson-item{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;color:var(--ink)}
+.lesson-item:hover{border-color:var(--purple2)}
+.tag{font-size:11.5px;font-weight:800;letter-spacing:.05em;background:var(--chip);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tag.done{background:color-mix(in srgb,var(--teal) 20%,var(--surface));color:var(--teal)}
+@media(max-width:560px){.brand{font-size:15px}.pill{font-size:12px;padding:5px 9px}.hero{padding:26px 20px}.skill-row{grid-template-columns:92px 1fr 40px}.wrap{padding:16px 14px 34px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD90lEQVR4nO3dMVLbQBiGYZNJQwc1HAWKNLkFt6BLnY5bcIs0KbgKPSVtCs8wTLBla79dybt+ntLYwjN+59dasuWLq5u7DZT6tvYToG8CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIvJ97SdAK2+vL19vvL69r/tfLvxm6mB2dvNVrZIENI4j0/ksz8gaaBAF9RQ/6jMTqHt5BJtgFJlAfatST7IdARERUMdqjZ9kawLqVd16irfpQOKwvq6LWzRnAnXpYAo731Ud81ZrbmQmUHO/fvxZ8t9NV7L9a8VRZAK1tXA9yxNQQ43qeXy+3PenI48HTt9t1nwSUCvLz55ZR5NrnUwVEBEBNTH80ueDgIgIiIiAiAioP08P7ztvn/X2e+LOs96gCWgoRzbkSDSnwrmw1fz++7P8sbd7p8j29n27obKzsBNMoDHtDKXFxzlMoF5d395PB7HMt3xMoI7V/Zpp2dYERERAfas1hIq3Yw3UvfBDhmGCJtAgyjrIB5gJNI5Zo6jWvk9Ao/koY5nrAwloWNVb2ckaiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIjPa1nvO5QPOJGGoCqWd54wSknlUMEpB61jJIQKxlhICMnxWNEBArEhARAa0jucr4SRHQCoapZyOg5Y1Uz2a8UxmnbLB0ts4loCFfvFNgF0ZEQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEGn6kdd8PmC/za8Iso35AB3/4/uMOShpA5V3YwXqK78xpqjaBymrYPsoo6ledCRTOEqOoXxUCqvLya6hTaUAVX3gN9chxICLRIvrgzPi6Op5+yNvriwV1X8onUEE9+26ctVlOSpMj0dOVbP86EYprHnbEGohIYUAT8+PIRczE3R6fL0ueE2uoPIFmLYGtlwdgF0ZEQEQERERARM4iIFfYbGf8D5Spp6nCgCbegR+ZxcTdnh7eS57TLuppbdjrREtnGRdXN3dljyw7mZo8kBNUvgYqO6+unsGUT6Ctugth9XTnLN7G004aUMWZYfz0qMIEqvLCq6dTdXZh4cuvnn6li+j/zF1TS6d3PlBGpPIE+szlXc5Bw4A4B44DEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQER+QdekOR+QbWQhgAAAABJRU5ErkJggg==" alt="">FluentPath AI</div>
+    <div class="spacer"></div>
+    <span class="pill hidden" id="topLevel"></span>
+    <span class="pill hidden" id="topXp"></span>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<nav class="bottomnav hidden" id="bottomNav" aria-label="Main">
+  <div class="bottomnav-in">
+    <button class="nav-btn" data-view="dashboard"><span class="nico">⌂</span>Home</button>
+    <button class="nav-btn" data-view="modules"><span class="nico">▦</span>Learn</button>
+    <button class="nav-btn" data-view="tutor"><span class="nico">✦</span>Tutor</button>
+    <button class="nav-btn" data-view="progress"><span class="nico">↗</span>Progress</button>
+    <button class="nav-btn" data-view="settings"><span class="nico">⚙</span>Settings</button>
+  </div>
+</nav>
+<script>
+"use strict";
+/* FluentPath AI — installable PWA edition.
+   Everything runs on the device: placement test, lessons, flashcards,
+   listening (device voices), speaking practice and the rule-based tutor.
+   No API key, no account, no server — so it stays free to run. */
+var LEVELS=["A1","A2","B1","B2","C1","C2"];
+var LEVEL_NAMES={A1:"Beginner",A2:"Elementary",B1:"Intermediate",B2:"Upper-Intermediate",C1:"Advanced",C2:"Proficiency"};
+var state={
+  view:"welcome", onboardStep:0,
+  profile:{goal:"",experience:"",minutes:15,purpose:""},
+  accent:"en-GB", theme:null, level:null, skillLevels:{}, skillScores:{},
+  xp:0, completed:{}, knownWords:{}, missionsAwarded:{},
+  activity:{lessons:0,words:0,listening:0,speaking:0,writing:0,reading:0,correct:0,answered:0},
+  tutorChat:[], tutorPending:null, startedAt:Date.now(),
+  streak:0, lastStudyDate:"", totalMinutes:0,
+  daily:{date:"",lessons:0,words:0,listening:0,speaking:0},
+  activityByDate:{}
+};
+/* ---------- On-device persistence ----------
+   All progress is saved in this browser on this device, so closing the
+   app and reopening it later keeps the learning history. Nothing is sent
+   to a server. */
+var STORAGE_KEY="fluentpath-ai-progress-v1";
+var lastTick=Date.now();
+function todayStr(d){
+  d=d||new Date();
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function ensureDaily(){
+  var today=todayStr();
+  var yesterday=todayStr(new Date(Date.now()-86400000));
+  if(state.lastStudyDate&&state.lastStudyDate!==today&&state.lastStudyDate!==yesterday)
+    state.streak=0;
+  if(state.daily.date!==today){
+    state.daily={date:today,lessons:0,words:0,listening:0,speaking:0};
+    state.missionsAwarded={};
+  }
+}
+function touchStreak(){
+  var today=todayStr();
+  if(state.lastStudyDate===today)return;
+  var yesterday=todayStr(new Date(Date.now()-86400000));
+  state.streak=state.lastStudyDate===yesterday?state.streak+1:1;
+  state.lastStudyDate=today;
+}
+function recordActivity(){
+  var today=todayStr();
+  state.activityByDate[today]=(state.activityByDate[today]||0)+1;
+  var keys=Object.keys(state.activityByDate).sort();
+  while(keys.length>70){delete state.activityByDate[keys.shift()]}
+}
+function saveState(){
+  var now=Date.now();
+  state.totalMinutes+=Math.min((now-lastTick)/60000,2);
+  lastTick=now;
+  try{
+    localStorage.setItem(STORAGE_KEY,JSON.stringify({
+      profile:state.profile,accent:state.accent,theme:state.theme,
+      level:state.level,skillLevels:state.skillLevels,skillScores:state.skillScores,
+      xp:state.xp,completed:state.completed,knownWords:state.knownWords,
+      missionsAwarded:state.missionsAwarded,activity:state.activity,
+      tutorChat:state.tutorChat.slice(-100),tutorPending:state.tutorPending,
+      streak:state.streak,lastStudyDate:state.lastStudyDate,
+      totalMinutes:state.totalMinutes,daily:state.daily,
+      activityByDate:state.activityByDate,onboardStep:state.onboardStep
+    }));
+  }catch(e){/* storage unavailable (e.g. private mode): session still works */}
+}
+function loadState(){
+  var data=null;
+  try{var raw=localStorage.getItem(STORAGE_KEY);if(raw)data=JSON.parse(raw)}catch(e){}
+  if(!data||typeof data!=="object")return;
+  function obj(v){return v&&typeof v==="object"&&!Array.isArray(v)?v:null}
+  function num(v){return typeof v==="number"&&isFinite(v)?v:null}
+  var profile=obj(data.profile);
+  if(profile){
+    ["goal","experience","purpose"].forEach(function(k){
+      if(typeof profile[k]==="string")state.profile[k]=profile[k];
+    });
+    if(num(profile.minutes)!==null&&profile.minutes>0)state.profile.minutes=profile.minutes;
+  }
+  if(data.accent==="en-GB"||data.accent==="en-US")state.accent=data.accent;
+  if(data.theme==="light"||data.theme==="dark")state.theme=data.theme;
+  if(LEVELS.indexOf(data.level)!==-1)state.level=data.level;
+  ["grammar","vocabulary","reading","listening","writing"].forEach(function(skill){
+    var sl=obj(data.skillLevels),ss=obj(data.skillScores);
+    if(sl&&LEVELS.indexOf(sl[skill])!==-1)state.skillLevels[skill]=sl[skill];
+    if(ss&&num(ss[skill])!==null)state.skillScores[skill]=ss[skill];
+  });
+  if(num(data.xp)!==null&&data.xp>=0)state.xp=data.xp;
+  ["completed","knownWords","missionsAwarded"].forEach(function(k){
+    var o=obj(data[k]);if(!o)return;
+    Object.keys(o).forEach(function(key){if(o[key])state[k][key]=true});
+  });
+  var act=obj(data.activity);
+  if(act)Object.keys(state.activity).forEach(function(k){
+    if(num(act[k])!==null&&act[k]>=0)state.activity[k]=act[k];
+  });
+  if(Array.isArray(data.tutorChat))
+    state.tutorChat=data.tutorChat.filter(function(m){
+      return m&&typeof m.text==="string";
+    }).map(function(m){return{me:!!m.me,text:m.text}}).slice(-100);
+  var pending=obj(data.tutorPending);
+  if(pending&&typeof pending.q==="string"&&Array.isArray(pending.o)&&num(pending.a)!==null)
+    state.tutorPending=pending;
+  if(num(data.streak)!==null&&data.streak>=0)state.streak=Math.floor(data.streak);
+  if(typeof data.lastStudyDate==="string")state.lastStudyDate=data.lastStudyDate;
+  if(num(data.totalMinutes)!==null&&data.totalMinutes>=0)state.totalMinutes=data.totalMinutes;
+  var daily=obj(data.daily);
+  if(daily&&typeof daily.date==="string"){
+    state.daily={date:daily.date,
+      lessons:num(daily.lessons)||0,words:num(daily.words)||0,
+      listening:num(daily.listening)||0,speaking:num(daily.speaking)||0};
+  }
+  var byDate=obj(data.activityByDate);
+  if(byDate)Object.keys(byDate).forEach(function(k){
+    if(num(byDate[k])!==null&&byDate[k]>0)state.activityByDate[k]=byDate[k];
+  });
+  if(num(data.onboardStep)!==null)
+    state.onboardStep=Math.max(0,Math.min(3,Math.floor(data.onboardStep)));
+  ensureDaily();
+  if(state.level)state.view="dashboard";
+}
+window.addEventListener("pagehide",saveState);
+document.addEventListener("visibilitychange",function(){
+  if(document.visibilityState==="hidden")saveState();
+});
+setInterval(saveState,30000);
+
+function $(s,r){return (r||document).querySelector(s)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(msg){var t=document.createElement("div");t.className="toast";t.textContent=msg;document.body.appendChild(t);setTimeout(function(){t.remove()},2800)}
+function addXp(n,label){state.xp+=n;touchStreak();updateTop();if(label)toast("+"+n+" XP — "+label);checkMissions();saveState()}
+function updateTop(){
+  var lv=$("#topLevel"),xp=$("#topXp");
+  if(state.level){lv.textContent=state.level+" · "+LEVEL_NAMES[state.level];lv.classList.remove("hidden")}
+  xp.textContent="✦ "+state.xp+" XP";xp.classList.toggle("hidden",!state.level);
+}
+function speak(text,rate){
+  if(!("speechSynthesis" in window)){toast("Audio is not available in this browser.");return}
+  speechSynthesis.cancel();
+  var u=new SpeechSynthesisUtterance(text);
+  u.lang=state.accent;u.rate=rate||0.95;
+  var voices=speechSynthesis.getVoices();
+  var v=voices.filter(function(x){return x.lang&&x.lang.replace("_","-").indexOf(state.accent)===0})[0]
+      ||voices.filter(function(x){return x.lang&&x.lang.indexOf("en")===0})[0];
+  if(v)u.voice=v;
+  speechSynthesis.speak(u);
+}
+if("speechSynthesis" in window)speechSynthesis.getVoices();
+$("#themeBtn").addEventListener("click",function(){
+  var cur=document.documentElement.getAttribute("data-theme");
+  var dark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+  state.theme=dark?"light":"dark";
+  document.documentElement.setAttribute("data-theme",state.theme);
+  saveState();
+});
+document.querySelectorAll(".nav-btn").forEach(function(b){
+  b.addEventListener("click",function(){go(b.getAttribute("data-view"))});
+});
+function go(view){state.view=view;render();window.scrollTo(0,0)}
+function setNav(){
+  var show=!!state.level;
+  $("#bottomNav").classList.toggle("hidden",!show);
+  document.querySelectorAll(".nav-btn").forEach(function(b){
+    b.classList.toggle("active",b.getAttribute("data-view")===state.view);
+  });
+  updateTop();
+}
+/* ---------- Placement test bank: 5 skills × 6 CEFR levels ---------- */
+var BANK={
+grammar:[
+ {q:"She ___ a teacher.",o:["is","are","am","be"],a:0},
+ {q:"Yesterday we ___ to the market.",o:["go","went","goes","going"],a:1},
+ {q:"I have lived here ___ 2020.",o:["for","from","since","until"],a:2},
+ {q:"If I ___ rich, I would travel the world.",o:["am","was being","were","will be"],a:2},
+ {q:"The report ___ by Friday, so please send your part today.",o:["will have been completed","completes yesterday","is complete last week","complete"],a:0},
+ {q:"Hardly ___ the door when the phone rang.",o:["I had closed","had I closed","I close","did I had closed"],a:1}],
+vocabulary:[
+ {q:"What is the opposite of “hot”?",o:["warm","cold","big","fast"],a:1},
+ {q:"A “journey” is closest in meaning to…",o:["a trip","a job","a meal","a house"],a:0},
+ {q:"Can I ___ your pen for a minute? I left mine at home.",o:["lend","borrow","rent a car","owe"],a:1},
+ {q:"He was reluctant to speak in public. “Reluctant” means…",o:["eager","unwilling","unable to hear","very loud"],a:1},
+ {q:"Smartphones are ubiquitous. “Ubiquitous” means…",o:["expensive","found everywhere","difficult to use","new"],a:1},
+ {q:"Her answer was equivocal, so nobody knew her real opinion. “Equivocal” means…",o:["very clear","ambiguous","angry","short"],a:1}],
+reading:[
+ {p:"Sara is 12 years old. She lives in Agadir with her family. Every morning she walks to school with her brother.",q:"How does Sara go to school?",o:["By bus","By car","She walks","By bicycle"],a:2},
+ {p:"The library opens at 9 a.m. and closes at 6 p.m. On Sundays it is closed. Students can borrow three books for two weeks.",q:"How long can students keep a book?",o:["One week","Two weeks","Three weeks","One month"],a:1},
+ {p:"When Youssef moved to a new city for work, he felt lonely at first. Then he joined a football team, and within a month he had made several good friends.",q:"What helped Youssef feel less lonely?",o:["Changing his job","Joining a football team","Moving back home","Working longer hours"],a:1},
+ {p:"Although the new bridge cost more than planned, officials argue it will save commuters forty minutes a day and reduce traffic in the city centre.",q:"What is the main benefit officials claim?",o:["It was cheap to build","It saves travel time","It looks beautiful","It created many jobs"],a:1},
+ {p:"The study, while limited in scope, suggests that brief daily practice yields more durable retention than infrequent marathon sessions — a finding consistent with earlier work on spaced repetition.",q:"What does the study suggest?",o:["Long rare sessions work best","Short daily practice is better for memory","Practice does not matter","The study was very large"],a:1},
+ {p:"Far from settling the debate, the minister's remarks — couched in deliberately ambiguous language — left both supporters and critics claiming victory.",q:"What was the effect of the minister's remarks?",o:["They ended the debate","Both sides thought they had won","Everyone was angry","Nobody listened"],a:1}],
+listening:[
+ {audio:"Hello, my name is Anna. I am from Canada.",q:"Where is Anna from?",o:["America","Canada","England","Australia"],a:1},
+ {audio:"Excuse me, the train to Casablanca leaves at half past three from platform two.",q:"When does the train leave?",o:["3:00","3:15","3:30","2:30"],a:2},
+ {audio:"I was going to buy the blue jacket, but it was too expensive, so I chose the black one instead.",q:"Which jacket did the speaker buy?",o:["The blue one","The black one","Both jackets","No jacket"],a:1},
+ {audio:"Due to the heavy rain, tomorrow's match has been postponed until next Saturday, although training will continue as usual.",q:"What has changed?",o:["Training is cancelled","The match moved to next Saturday","The match is tomorrow","It will rain next Saturday"],a:1},
+ {audio:"While the proposal has merit, the committee remains unconvinced that the projected savings justify the initial outlay.",q:"How does the committee feel?",o:["Fully supportive","Not yet convinced","Angry about the cost","Ready to vote yes"],a:1},
+ {audio:"Had we known the ferry would be cancelled, we would never have driven to the port at dawn.",q:"What happened?",o:["They knew about the cancellation","They drove to the port early and the ferry was cancelled","They took the ferry at dawn","They decided not to travel"],a:1}],
+writing:[
+ {q:"Choose the correct sentence.",o:["I is happy today.","I am happy today.","I are happy today.","Me happy today."],a:1},
+ {q:"Choose the correct sentence.",o:["She don't like coffee.","She doesn't likes coffee.","She doesn't like coffee.","She not like coffee."],a:2},
+ {q:"Choose the most natural sentence.",o:["I am interesting in music.","I am interested in music.","Music is interested in me.","I interest music."],a:1},
+ {q:"Choose the correct sentence.",o:["The informations were useful.","The information was useful.","Informations was useful.","An information were useful."],a:1},
+ {q:"Choose the best formal opening for an email to a company.",o:["Hey guys,","Dear Sir or Madam,","Yo, listen,","Hi hi hi,"],a:1},
+ {q:"Choose the sentence with correct punctuation.",o:["However the results, were clear.","However, the results were clear.","However the results were, clear.","However; the results, were clear."],a:1}]
+};
+var SKILLS=["grammar","vocabulary","reading","listening","writing"];
+var SKILL_LABEL={grammar:"Grammar",vocabulary:"Vocabulary",reading:"Reading",listening:"Listening",writing:"Writing"};
+var test=null;
+function startTest(){
+  var start=state.profile.experience==="advanced"?4:state.profile.experience==="some"?3:2;
+  test={i:0,total:20,ability:{},used:{},correct:{},asked:{}};
+  SKILLS.forEach(function(s){test.ability[s]=start;test.used[s]=[];test.correct[s]=0;test.asked[s]=0});
+  go("test");
+}
+function currentQuestion(){
+  var skill=SKILLS[test.i%SKILLS.length];
+  var target=Math.max(1,Math.min(6,Math.round(test.ability[skill])));
+  var order=[target,target+1,target-1,target+2,target-2,target+3,target-3];
+  for(var k=0;k<order.length;k++){
+    var lv=order[k];
+    if(lv>=1&&lv<=6&&test.used[skill].indexOf(lv)===-1){
+      test.used[skill].push(lv);
+      return {skill:skill,level:lv,item:BANK[skill][lv-1]};
+    }
+  }
+  return null;
+}
+function answerTest(choice,btn){
+  var cur=test.current,item=cur.item;
+  var right=choice===item.a;
+  test.asked[cur.skill]++;
+  if(right){test.correct[cur.skill]++;test.ability[cur.skill]=Math.min(6,test.ability[cur.skill]+0.55)}
+  else{test.ability[cur.skill]=Math.max(1,test.ability[cur.skill]-0.55)}
+  state.activity.answered++;if(right)state.activity.correct++;
+  document.querySelectorAll(".option").forEach(function(o,idx){
+    o.disabled=true;
+    if(idx===item.a)o.classList.add("correct");
+    else if(idx===choice)o.classList.add("wrong");
+  });
+  var fb=$("#testFeedback");
+  fb.className="feedback "+(right?"good":"bad");
+  fb.textContent=right?"Correct. The next question will be a little harder.":"Not quite — the correct answer is highlighted. The next question adjusts to your level.";
+  $("#testNext").classList.remove("hidden");
+}
+function finishTest(){
+  var sum=0;
+  SKILLS.forEach(function(s){
+    var lv=Math.max(1,Math.min(6,Math.round(test.ability[s])));
+    state.skillLevels[s]=LEVELS[lv-1];
+    state.skillScores[s]=test.asked[s]?Math.round(100*test.correct[s]/test.asked[s]):0;
+    sum+=lv;
+  });
+  state.level=LEVELS[Math.max(0,Math.min(5,Math.round(sum/SKILLS.length)-1))];
+  state.xp+=50;touchStreak();recordActivity();
+  go("results");
+}
+/* ---------- Onboarding ---------- */
+var ONBOARD=[
+ {key:"goal",title:"What is your main goal?",options:["Speak confidently in daily life","Get a better job","Pass an exam (IELTS / TOEFL)","Travel without fear","Study in English"]},
+ {key:"purpose",title:"Where will you use English most?",options:["Work","Studies","Travel","Exams","Everyday communication"]},
+ {key:"experience",title:"How much English do you know now?",options:[["beginner","Almost nothing — I am starting"],["some","I know the basics"],["advanced","I can already hold a conversation"]]},
+ {key:"minutes",title:"How much time can you study each day?",options:[[5,"5 minutes"],[15,"15 minutes"],[30,"30 minutes"],[60,"1 hour or more"]]}
+];
+function renderWelcome(app){
+  app.innerHTML=
+  '<section class="hero"><p class="kicker" style="color:#c9b8ff">FluentPath AI</p>'+
+  '<h1>Your journey to fluent English starts here.</h1>'+
+  '<p>Learn English your way, at your level, with your personal AI tutor. First, a short adaptive placement test finds your real CEFR level — from A1 to C2.</p>'+
+  '<div class="hero-actions"><button class="btn" id="startBtn">Start Learning</button>'+
+  '<button class="btn secondary" id="haveAccount">I Already Have an Account</button></div>'+
+  '<svg class="hero-path" viewBox="0 0 300 190" aria-hidden="true"><path d="M20 165 H95 V105 H175 V45 H275" fill="none" stroke="#8b5cf6" stroke-width="10" stroke-linecap="round"/><circle cx="20" cy="165" r="14" fill="#fff"/><circle cx="275" cy="45" r="14" fill="#2dd4bf"/></svg></section>'+
+  '<div class="grid grid3" style="margin-top:18px">'+
+  '<div class="card"><div class="module-ico">◎</div><h3 style="margin:10px 0 4px">Adaptive placement</h3><p class="muted" style="margin:0">20 questions across grammar, vocabulary, reading, listening and writing. Difficulty follows your answers.</p></div>'+
+  '<div class="card"><div class="module-ico">▦</div><h3 style="margin:10px 0 4px">Six skill modules</h3><p class="muted" style="margin:0">Vocabulary flashcards, grammar, listening, speaking, reading and writing — matched to your level.</p></div>'+
+  '<div class="card"><div class="module-ico">▣</div><h3 style="margin:10px 0 4px">Install it like an app</h3><p class="muted" style="margin:0">Add FluentPath to your home screen on iPhone or Android. Everything runs on your phone, your progress is saved on the device, and the installed app works offline after the first visit — free, no account, no API key.</p></div></div>'+
+  '<div class="card" style="margin-top:18px"><div class="between"><div><h3>Put FluentPath on your phone</h3><p class="muted" style="margin:4px 0 0">Install instructions for iPhone and Android, plus how to publish it free with GitHub Pages.</p></div>'+
+  '<button class="btn secondary" id="installBtn">How to install</button></div></div>';
+  $("#startBtn").addEventListener("click",function(){state.onboardStep=0;go("onboard")});
+  $("#haveAccount").addEventListener("click",function(){
+    toast("No account needed — your learning happens on this device. Start with the placement test.");
+    state.onboardStep=0;go("onboard");
+  });
+  $("#installBtn").addEventListener("click",function(){go("install")});
+}
+function renderOnboard(app){
+  var step=ONBOARD[state.onboardStep];
+  var html='<p class="kicker">Step '+(state.onboardStep+1)+' of '+ONBOARD.length+'</p>'+
+    '<h2 style="font-size:28px;margin:8px 0 6px">'+esc(step.title)+'</h2>'+
+    '<p class="muted">This helps personalize your plan. Your real level comes from the placement test next.</p>'+
+    '<div class="progress" style="margin:16px 0 22px"><i style="width:'+((state.onboardStep)/ONBOARD.length*100)+'%"></i></div>';
+  step.options.forEach(function(o){
+    var val=Array.isArray(o)?o[0]:o,label=Array.isArray(o)?o[1]:o;
+    html+='<button class="option" data-val="'+esc(val)+'">'+esc(label)+'</button>';
+  });
+  if(state.onboardStep>0)html+='<button class="btn secondary" id="backBtn">Back</button>';
+  app.innerHTML=html;
+  app.querySelectorAll(".option").forEach(function(b){
+    b.addEventListener("click",function(){
+      var v=b.getAttribute("data-val");
+      state.profile[step.key]=step.key==="minutes"?parseInt(v,10):v;
+      if(state.onboardStep<ONBOARD.length-1){state.onboardStep++;render()}
+      else go("testIntro");
+    });
+  });
+  var back=$("#backBtn");if(back)back.addEventListener("click",function(){state.onboardStep--;render()});
+}
+function renderTestIntro(app){
+  app.innerHTML='<div class="card" style="max-width:680px;margin:24px auto"><p class="kicker">Placement test</p>'+
+  '<h2 style="font-size:28px;margin:8px 0">Let’s find your real level</h2>'+
+  '<p class="muted">20 questions covering grammar, vocabulary, reading, listening and writing. Answer correctly and questions get harder; struggle and they get easier — separately for each skill. It takes about 5 minutes. For listening questions, tap the play button.</p>'+
+  '<ul class="muted"><li>Do not guess randomly — honest answers give an honest level.</li><li>This is an estimated placement, not an official certified exam result.</li></ul>'+
+  '<button class="btn block" id="beginTest">Begin the test</button></div>';
+  $("#beginTest").addEventListener("click",startTest);
+}
+function renderTest(app){
+  if(!test){startTest();return}
+  if(test.i>=test.total){finishTest();return}
+  var cur=currentQuestion();
+  if(!cur){test.i++;renderTest(app);return}
+  test.current=cur;
+  var item=cur.item;
+  var html='<div style="max-width:720px;margin:0 auto"><div class="between"><p class="kicker">'+SKILL_LABEL[cur.skill]+'</p>'+
+    '<span class="muted small">Question '+(test.i+1)+' of '+test.total+'</span></div>'+
+    '<div class="progress" style="margin:10px 0 22px"><i style="width:'+(test.i/test.total*100)+'%"></i></div>';
+  if(item.p)html+='<div class="passage">'+esc(item.p)+'</div>';
+  if(item.audio)html+='<div class="card" style="text-align:center"><button class="btn navy" id="playAudio">▶ Play audio</button><p class="muted small" style="margin:10px 0 0">Listen, then choose the best answer. You can replay.</p></div>';
+  html+='<h2 style="font-size:23px;margin:20px 0 16px">'+esc(item.q)+'</h2>';
+  item.o.forEach(function(o,idx){html+='<button class="option" data-i="'+idx+'">'+esc(o)+'</button>'});
+  html+='<div id="testFeedback"></div><button class="btn block hidden" id="testNext">'+(test.i+1>=test.total?"See my results":"Next question")+'</button></div>';
+  app.innerHTML=html;
+  var play=$("#playAudio");if(play)play.addEventListener("click",function(){speak(item.audio,0.92)});
+  app.querySelectorAll(".option").forEach(function(b){
+    b.addEventListener("click",function(){answerTest(parseInt(b.getAttribute("data-i"),10),b)});
+  });
+  $("#testNext").addEventListener("click",function(){test.i++;render()});
+}
+function renderResults(app){
+  var sorted=SKILLS.slice().sort(function(a,b){return LEVELS.indexOf(state.skillLevels[b])-LEVELS.indexOf(state.skillLevels[a])});
+  var strong=sorted.slice(0,2),weak=sorted.slice(-2).reverse();
+  var html='<div style="max-width:760px;margin:0 auto"><p class="kicker">Your estimated level</p>'+
+  '<div class="hero" style="margin-top:10px"><h1>'+state.level+' · '+LEVEL_NAMES[state.level]+'</h1>'+
+  '<p>'+levelExplanation(state.level)+'</p><p class="small">Estimated placement from this test — not an official certified examination result. +50 XP for completing it.</p></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Skill by skill</h3>';
+  SKILLS.forEach(function(s){
+    html+='<div class="skill-row"><strong>'+SKILL_LABEL[s]+'</strong><div class="progress"><i style="width:'+((LEVELS.indexOf(state.skillLevels[s])+1)/6*100)+'%"></i></div><span class="tag">'+state.skillLevels[s]+'</span></div>'+
+    '<p class="muted small" style="margin:-4px 0 6px">'+state.skillScores[s]+'% correct in this skill</p>';
+  });
+  html+='<p class="muted small">Speaking was not scored in this test — practise it in the Speaking module, where your pronunciation is checked by speech recognition.</p></div>'+
+  '<div class="grid grid2" style="margin-top:16px">'+
+  '<div class="card"><h3>Your strengths</h3><p class="muted">'+strong.map(function(s){return SKILL_LABEL[s]+" ("+state.skillLevels[s]+")"}).join(" and ")+'. We will keep these growing with harder material.</p></div>'+
+  '<div class="card"><h3>Focus next</h3><p class="muted">'+weak.map(function(s){return SKILL_LABEL[s]+" ("+state.skillLevels[s]+")"}).join(" and ")+'. Your daily plan puts extra practice here.</p></div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Recommended path</h3><p class="muted">Start at '+state.level+', study '+state.profile.minutes+' minutes a day'+(state.profile.goal?' toward your goal: “'+esc(state.profile.goal)+'”':'')+'. Complete lessons to unlock the next level, and retake this test any time from Settings to measure progress.</p>'+
+  '<button class="btn block" id="toAccent">Choose my accent</button></div></div>';
+  app.innerHTML=html;
+  $("#toAccent").addEventListener("click",function(){go("accent")});
+}
+function levelExplanation(lv){
+  return {A1:"You are starting out. You can understand and use simple everyday words and phrases — a perfect place to build strong foundations.",
+  A2:"You can handle simple, routine tasks and talk about familiar topics like family, work and shopping.",
+  B1:"You can deal with most situations while travelling and describe experiences, plans and opinions in simple connected text.",
+  B2:"You can interact fluently with native speakers and understand the main ideas of complex text.",
+  C1:"You can use English flexibly for social, academic and professional purposes, with well-structured detailed text.",
+  C2:"You understand virtually everything you hear or read and express yourself precisely, even on complex subjects."}[lv];
+}
+function renderAccent(app){
+  var html='<div style="max-width:760px;margin:0 auto"><p class="kicker">Accent</p>'+
+  '<h2 style="font-size:29px;margin:8px 0 6px">Choose the English accent you want to master.</h2>'+
+  '<p class="muted">This sets the voice for listening exercises, pronunciation practice and your tutor. You can change it later in Settings. It does not change your CEFR level.</p>'+
+  '<div class="grid grid2" style="margin-top:18px">';
+  [["en-GB","British English","GB","flag-gb","British pronunciation, vocabulary like “flat” and “holiday”, and British listening examples.","Hello! Lovely to meet you. Would you like a cup of tea?"],
+   ["en-US","American English","US","flag-us","American pronunciation, vocabulary like “apartment” and “vacation”, and American listening examples.","Hi there! Great to meet you. Want to grab a coffee?"]].forEach(function(a){
+    html+='<div class="card accent-card'+(state.accent===a[0]?" selected":"")+'" data-accent="'+a[0]+'">'+
+    '<span class="flag-chip '+a[3]+'">'+a[2]+'</span><h3 style="margin:12px 0 4px">'+a[1]+'</h3>'+
+    '<p class="muted">'+a[4]+'</p>'+
+    '<div class="row"><button class="btn secondary small" data-sample="'+a[0]+'" data-text="'+esc(a[5])+'">▶ Hear a sample</button>'+
+    '<button class="btn small" data-choose="'+a[0]+'">'+(state.accent===a[0]?"Selected":"Choose")+'</button></div></div>';
+  });
+  html+='</div><button class="btn block" id="toDash" style="margin-top:18px">Go to my dashboard</button></div>';
+  app.innerHTML=html;
+  app.querySelectorAll("[data-sample]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var prev=state.accent;state.accent=b.getAttribute("data-sample");
+      speak(b.getAttribute("data-text"));state.accent=prev;
+    });
+  });
+  app.querySelectorAll("[data-choose]").forEach(function(b){
+    b.addEventListener("click",function(){state.accent=b.getAttribute("data-choose");render()});
+  });
+  $("#toDash").addEventListener("click",function(){go("dashboard")});
+}
+/* ---------- Learning content ---------- */
+var GRAMMAR_LESSONS=[
+ {id:"g1",level:"A1",title:"The verb “be”",objective:"Introduce yourself and describe people.",
+  explain:"Use am with I, is with he/she/it, and are with you/we/they. In Arabic: أنا أكون / هو يكون — but in English you must always say it.",
+  examples:["I am a student.","She is from Morocco.","They are happy today."],
+  quiz:[{q:"He ___ my brother.",o:["am","is","are"],a:1,why:"Use “is” with he/she/it."},
+        {q:"We ___ ready.",o:["is","am","are"],a:2,why:"Use “are” with we/they/you."},
+        {q:"___ you tired?",o:["Are","Is","Am"],a:0,why:"Questions with “you” start with “Are”."}]},
+ {id:"g2",level:"A1",title:"Present simple",objective:"Talk about routines and facts.",
+  explain:"For habits and facts use the base verb. Add -s for he/she/it: “She works every day.”",
+  examples:["I wake up at seven.","He plays football on Sundays.","Water boils at 100°C."],
+  quiz:[{q:"She ___ to school by bus.",o:["go","goes","going"],a:1,why:"Add -es after she/he/it."},
+        {q:"They ___ in Casablanca.",o:["lives","live","living"],a:1,why:"No -s with “they”."},
+        {q:"___ he speak French?",o:["Do","Does","Is"],a:1,why:"Use “Does” for he/she/it questions."}]},
+ {id:"g3",level:"A1",title:"Articles: a, an, the",objective:"Use articles naturally.",
+  explain:"Use a/an for one thing mentioned for the first time (an before vowel sounds). Use the when both people know which thing you mean.",
+  examples:["I saw a dog. The dog was small.","She is an engineer.","The sun rises in the east."],
+  quiz:[{q:"I need ___ umbrella.",o:["a","an","the"],a:1,why:"“Umbrella” starts with a vowel sound, so “an”."},
+        {q:"Close ___ door, please. (we both see it)",o:["a","an","the"],a:2,why:"A specific known door takes “the”."},
+        {q:"He is ___ teacher.",o:["a","an","—"],a:0,why:"Jobs take a/an: “a teacher”."}]},
+ {id:"g4",level:"A2",title:"Past simple",objective:"Tell stories about yesterday and last year.",
+  explain:"Regular verbs add -ed (worked, visited). Many common verbs are irregular: go→went, see→saw, buy→bought. Time words: yesterday, last week, in 2020.",
+  examples:["Yesterday I went to the market.","She visited her family last week.","We bought a new phone."],
+  quiz:[{q:"Last night we ___ a film.",o:["watch","watched","watches"],a:1,why:"“Last night” is past: watched."},
+        {q:"He ___ to work by train yesterday.",o:["go","went","goes"],a:1,why:"Past of “go” is “went”."},
+        {q:"Did you ___ the match?",o:["saw","see","seen"],a:1,why:"After “did”, use the base verb “see”."}]},
+ {id:"g5",level:"A2",title:"Comparatives",objective:"Compare people, places and things.",
+  explain:"Short adjectives add -er + than (bigger than). Long adjectives use more (more interesting than). Irregular: good→better, bad→worse.",
+  examples:["Casablanca is bigger than Agadir.","This book is more interesting than that one.","Today is better than yesterday."],
+  quiz:[{q:"My car is ___ than yours.",o:["fast","faster","more fast"],a:1,why:"Short adjective: faster than."},
+        {q:"English is ___ than I thought.",o:["easier","more easy","easyer"],a:0,why:"Easy → easier (y becomes i)."},
+        {q:"This is the ___ day of my life!",o:["better","best","more good"],a:1,why:"Superlative of good is “best”."}]},
+ {id:"g6",level:"A2",title:"Future with “going to”",objective:"Talk about plans and intentions.",
+  explain:"Use be + going to + verb for plans you already decided: “I am going to travel in July.”",
+  examples:["We are going to visit Marrakech.","She is going to study medicine.","Look at the clouds — it is going to rain."],
+  quiz:[{q:"I ___ visit my friend tomorrow.",o:["am going to","go yesterday","going"],a:0,why:"Plan: am going to + verb."},
+        {q:"They ___ buy a house next year.",o:["is going to","are going to","be going"],a:1,why:"“They” takes “are”."},
+        {q:"___ you going to come?",o:["Is","Are","Do"],a:1,why:"Questions: Are you going to…?"}]},
+ {id:"g7",level:"B1",title:"Present perfect",objective:"Connect the past with now.",
+  explain:"Use have/has + past participle for experiences and recent actions with a result now: “I have lost my keys” (I still don't have them). Use since for a starting point, for for a duration.",
+  examples:["I have visited London twice.","She has just finished her homework.","We have lived here since 2021."],
+  quiz:[{q:"I have known him ___ 2019.",o:["for","since","from"],a:1,why:"Since + starting point."},
+        {q:"Have you ever ___ sushi?",o:["eat","ate","eaten"],a:2,why:"Past participle: eaten."},
+        {q:"She ___ her keys, so she can't enter.",o:["has lost","loses yesterday","lose"],a:0,why:"Past action, result now: has lost."}]},
+ {id:"g8",level:"B1",title:"First conditional",objective:"Talk about real future possibilities.",
+  explain:"If + present simple, will + verb: “If it rains, we will stay home.” The if-part is possible, not imaginary.",
+  examples:["If you study, you will pass.","If she calls, I will tell her.","We will go if the weather is good."],
+  quiz:[{q:"If I see him, I ___ him the message.",o:["give yesterday","will give","gave"],a:1,why:"Result part uses “will”."},
+        {q:"If it ___ tomorrow, we'll cancel.",o:["rains","will rain","rained"],a:0,why:"If-part uses present simple."},
+        {q:"You will feel better if you ___ some rest.",o:["get","will get","got yesterday"],a:0,why:"If + present simple: get."}]}
+];
+var VOCAB_DECKS=[
+ {id:"v1",level:"A1",title:"Everyday words",words:[
+  ["house","منزل","We live in a small house.","home","—"],["water","ماء","Can I have some water, please?","—","—"],
+  ["friend","صديق","My friend lives near me.","mate","enemy"],["happy","سعيد","She is happy today.","glad","sad"],
+  ["big","كبير","That is a big city.","large","small"],["eat","يأكل","We eat lunch at one.","have a meal","—"],
+  ["morning","صباح","Good morning! How are you?","—","evening"],["book","كتاب","This book is interesting.","—","—"],
+  ["school","مدرسة","The children go to school.","—","—"],["money","مال","I need money for the bus.","cash","—"],
+  ["fast","سريع","He runs very fast.","quick","slow"],["beautiful","جميل","What a beautiful garden!","lovely","ugly"]]},
+ {id:"v2",level:"A2",title:"Travel & work",words:[
+  ["journey","رحلة","The journey took five hours.","trip","—"],["ticket","تذكرة","I bought a train ticket.","—","—"],
+  ["meeting","اجتماع","The meeting starts at ten.","—","—"],["busy","مشغول","I am busy this week.","occupied","free"],
+  ["cheap","رخيص","This hotel is cheap and clean.","inexpensive","expensive"],["arrive","يصل","We arrive at noon.","reach","leave"],
+  ["office","مكتب","She works in an office.","—","—"],["weather","طقس","The weather is sunny today.","—","—"],
+  ["borrow","يستعير","Can I borrow your pen?","—","lend"],["decide","يقرر","We need to decide today.","choose","—"],
+  ["improve","يحسّن","I want to improve my English.","get better","worsen"],["language","لغة","English is a global language.","—","—"]]},
+ {id:"v3",level:"B1",title:"Phrasal verbs",words:[
+  ["look for","يبحث عن","I am looking for my keys.","search for","find"],["give up","يستسلم","Don't give up — keep practising.","quit","continue"],
+  ["take off","يقلع / يخلع","The plane takes off at nine.","depart","land"],["put on","يرتدي","Put on your jacket, it's cold.","wear","take off"],
+  ["find out","يكتشف","I found out the truth yesterday.","discover","—"],["look after","يعتني بـ","She looks after her little brother.","take care of","neglect"],
+  ["turn down","يرفض / يخفض","He turned down the job offer.","refuse","accept"],["come up with","يبتكر","We came up with a great idea.","invent","—"]]}
+];
+var LISTENING=[
+ {id:"l1",level:"A1",title:"At the café",script:"Waiter: Good morning! What would you like? Customer: A coffee and a croissant, please. Waiter: Small or large coffee? Customer: Large, please. Waiter: That's twenty dirhams.",
+  quiz:[{q:"What does the customer order?",o:["Tea and cake","Coffee and a croissant","Orange juice","Only coffee"],a:1,why:"“A coffee and a croissant, please.”"},
+        {q:"How much does it cost?",o:["Ten dirhams","Fifteen dirhams","Twenty dirhams","Fifty dirhams"],a:2,why:"“That's twenty dirhams.”"}]},
+ {id:"l2",level:"A2",title:"Train announcement",script:"Attention passengers. The train to Rabat, scheduled for four fifteen, will now depart at four forty from platform three. We apologise for the delay.",
+  quiz:[{q:"Where is the train going?",o:["Casablanca","Rabat","Marrakech","Tangier"],a:1,why:"“The train to Rabat…”"},
+        {q:"What time does it leave now?",o:["4:15","4:30","4:40","3:40"],a:2,why:"It will now depart at four forty."},
+        {q:"Which platform?",o:["Platform one","Platform two","Platform three","Platform four"],a:2,why:"“…from platform three.”"}]},
+ {id:"l3",level:"B1",title:"Job interview",script:"Interviewer: Tell me about your experience. Candidate: I worked in customer service for three years, where I helped clients solve problems. Interviewer: And why do you want this job? Candidate: Because your company values teamwork, and I want to grow with a team like that.",
+  quiz:[{q:"How long did the candidate work in customer service?",o:["One year","Two years","Three years","Five years"],a:2,why:"“I worked in customer service for three years.”"},
+        {q:"Why does the candidate want the job?",o:["Higher salary","The company values teamwork","Shorter hours","It is near home"],a:1,why:"“Your company values teamwork…”"}]},
+ {id:"l4",level:"B2",title:"Podcast: habits",script:"Welcome back. Today we are discussing habits. Research shows that small actions, repeated daily, beat occasional bursts of motivation. If you read ten pages every morning, you will finish a book every month without really trying.",
+  quiz:[{q:"What beats motivation, according to the speaker?",o:["Talent","Small daily actions","Expensive courses","Luck"],a:1,why:"“Small actions, repeated daily, beat occasional bursts of motivation.”"},
+        {q:"Reading ten pages each morning lets you…",o:["Read faster","Finish a book every month","Remember everything","Write a book"],a:1,why:"“…you will finish a book every month.”"}]}
+];
+var READING=[
+ {id:"r1",level:"A1",title:"My day",text:"My name is Omar. I wake up at six thirty. I drink tea and eat bread with olive oil. Then I go to work by bus. In the evening, I study English for twenty minutes and watch the news with my family.",
+  gloss:[["wake up","يستيقظ"],["evening","مساء"],["news","أخبار"]],
+  quiz:[{q:"What time does Omar wake up?",o:["Six","Six thirty","Seven","Seven thirty"],a:1,why:"“I wake up at six thirty.”"},
+        {q:"How does he go to work?",o:["By car","On foot","By bus","By train"],a:2,why:"“I go to work by bus.”"}]},
+ {id:"r2",level:"A2",title:"A trip to the mountains",text:"Last weekend, Salma and her cousins travelled to the Atlas Mountains. They walked for three hours, ate lunch beside a river, and took many photos. The air was cold but clean. Salma said it was the best day of her year.",
+  gloss:[["travelled","سافر"],["beside","بجانب"],["clean","نقي"]],
+  quiz:[{q:"How long did they walk?",o:["One hour","Two hours","Three hours","All day"],a:2,why:"“They walked for three hours.”"},
+        {q:"How did Salma feel about the day?",o:["It was boring","It was the best day of her year","She was tired and angry","She wanted to go home"],a:1,why:"“The best day of her year.”"}]},
+ {id:"r3",level:"B1",title:"Working from home",text:"Since 2020, millions of people have worked from home. Many enjoy the flexibility and save time on travel. However, some miss their colleagues and find it hard to separate work from rest. Experts suggest a fixed routine and a dedicated workspace.",
+  gloss:[["flexibility","مرونة"],["colleagues","زملاء"],["dedicated","مخصص"]],
+  quiz:[{q:"What do many people enjoy about working from home?",o:["More meetings","Flexibility and saved travel time","Higher salary","Free food"],a:1,why:"“Many enjoy the flexibility and save time on travel.”"},
+        {q:"What do experts suggest?",o:["Work all night","A fixed routine and dedicated workspace","Never rest","Change jobs"],a:1,why:"“A fixed routine and a dedicated workspace.”"}]},
+ {id:"r4",level:"B2",title:"The value of sleep",text:"Sleep is not a luxury but a biological necessity. During deep sleep, the brain consolidates memories and clears metabolic waste. Chronic deprivation impairs judgement, weakens immunity and increases the risk of heart disease. Most adults need seven to nine hours nightly.",
+  gloss:[["consolidates","يرسّخ"],["deprivation","حرمان"],["impairs","يضعف"]],
+  quiz:[{q:"What happens during deep sleep?",o:["The brain stops working","Memories are consolidated","We dream only","Nothing important"],a:1,why:"“The brain consolidates memories…”"},
+        {q:"How much sleep do most adults need?",o:["Four to five hours","Five to six hours","Seven to nine hours","Ten to twelve hours"],a:2,why:"“Seven to nine hours nightly.”"}]}
+];
+var WRITING_PROMPTS=[
+ {id:"w1",level:"A1",title:"Introduce yourself",prompt:"Write 3–5 sentences about yourself: your name, where you are from, your job or studies, and one hobby.",example:"My name is Sara. I am from Morocco. I am a student. I like football."},
+ {id:"w2",level:"A2",title:"Yesterday",prompt:"Write about yesterday. What did you do in the morning, afternoon and evening? Use past simple.",example:"Yesterday I woke up early. In the afternoon I visited my friend. In the evening we watched a film."},
+ {id:"w3",level:"B1",title:"A polite email",prompt:"Write a short email to a hotel: ask about a room for two nights, the price, and breakfast. Start with “Dear Sir or Madam,”.",example:"Dear Sir or Madam, I would like to book a room for two nights. Could you tell me the price? Is breakfast included? Thank you."},
+ {id:"w4",level:"B2",title:"Your opinion",prompt:"Do you think working from home is better than working in an office? Give two reasons and a conclusion.",example:"In my opinion, working from home is better because it saves time. However, some people miss their colleagues. Overall, flexibility wins."}
+];
+var SPEAKING=[
+ {id:"s1",level:"A1",title:"Introducing yourself",turns:[
+   {ask:"Hello! What's your name?",hint:"My name is…"},
+   {ask:"Nice to meet you. Where are you from?",hint:"I am from…"},
+   {ask:"What do you do — work or study?",hint:"I am a… / I work as…"},
+   {ask:"Great. What do you like doing in your free time?",hint:"I like…"}]},
+ {id:"s2",level:"A2",title:"Ordering food",turns:[
+   {ask:"Good evening! Are you ready to order?",hint:"Yes, I would like…"},
+   {ask:"Would you like anything to drink?",hint:"A glass of water, please."},
+   {ask:"How would you like your steak — rare, medium or well done?",hint:"Medium, please."},
+   {ask:"Anything else?",hint:"That's all, thank you."}]},
+ {id:"s3",level:"B1",title:"Job interview",turns:[
+   {ask:"Tell me about yourself.",hint:"I have experience in…"},
+   {ask:"What is your greatest strength?",hint:"I am good at…"},
+   {ask:"Why do you want this job?",hint:"Because I want to…"},
+   {ask:"Do you have any questions for us?",hint:"Yes — when would I start?"}]},
+ {id:"s4",level:"A2",title:"At the hotel",turns:[
+   {ask:"Welcome! Do you have a reservation?",hint:"Yes, under the name…"},
+   {ask:"How many nights will you stay?",hint:"Three nights."},
+   {ask:"Breakfast is from seven to ten. Is that okay?",hint:"Yes, perfect."},
+   {ask:"Here is your key. Room 204, second floor.",hint:"Thank you very much."}]}
+];
+/* Generic quiz runner used by grammar, listening and reading */
+var quizState=null;
+function runQuiz(app,items,onDone){
+  quizState={items:items,i:0,correct:0,onDone:onDone};
+  renderQuizItem(app);
+}
+function renderQuizItem(app){
+  var q=quizState.items[quizState.i];
+  var html='<p class="kicker">Exercise '+(quizState.i+1)+' of '+quizState.items.length+'</p>'+
+  '<div class="progress" style="margin:10px 0 18px"><i style="width:'+(quizState.i/quizState.items.length*100)+'%"></i></div>'+
+  '<h3 style="font-size:20px;margin-bottom:14px">'+esc(q.q)+'</h3>';
+  q.o.forEach(function(o,idx){html+='<button class="option" data-i="'+idx+'">'+esc(o)+'</button>'});
+  html+='<div id="qFeedback"></div><button class="btn block hidden" id="qNext">'+(quizState.i+1>=quizState.items.length?"Finish":"Next")+'</button>';
+  var box=$("#quizBox");box.innerHTML=html;
+  box.querySelectorAll(".option").forEach(function(b){
+    b.addEventListener("click",function(){
+      var choice=parseInt(b.getAttribute("data-i"),10),right=choice===q.a;
+      if(right)quizState.correct++;
+      state.activity.answered++;if(right)state.activity.correct++;
+      box.querySelectorAll(".option").forEach(function(o,idx){
+        o.disabled=true;
+        if(idx===q.a)o.classList.add("correct");else if(idx===choice)o.classList.add("wrong");
+      });
+      var fb=$("#qFeedback");fb.className="feedback "+(right?"good":"bad");
+      fb.textContent=(right?"Correct! ":"Not quite. ")+(q.why||"");
+      $("#qNext").classList.remove("hidden");
+    });
+  });
+  $("#qNext").addEventListener("click",function(){
+    quizState.i++;
+    if(quizState.i>=quizState.items.length)quizState.onDone(quizState.correct,quizState.items.length);
+    else renderQuizItem(app);
+  });
+}
+function backBtn(view){return '<button class="btn secondary small" data-back="'+view+'" style="margin-bottom:16px">← Back</button>'}
+function wireBack(app){app.querySelectorAll("[data-back]").forEach(function(b){b.addEventListener("click",function(){go(b.getAttribute("data-back"))})})}
+/* ---------- Dashboard & modules ---------- */
+var MODULES=[
+ {id:"vocab",ico:"▤",title:"Vocabulary",desc:"Flashcards with spaced repetition, examples and Arabic meanings."},
+ {id:"grammar",ico:"¶",title:"Grammar",desc:"Clear explanations, real examples and exercises by level."},
+ {id:"listening",ico:"♪",title:"Listening",desc:"Conversations and announcements in your chosen accent."},
+ {id:"speaking",ico:"◉",title:"Speaking",desc:"Role-play conversations with speech recognition or typing."},
+ {id:"reading",ico:"☰",title:"Reading",desc:"Stories and articles matched to your level, with glossaries."},
+ {id:"writing",ico:"✎",title:"Writing",desc:"Guided prompts with instant correction of common mistakes."}
+];
+function missions(){
+  return [
+   {id:"m-words",label:"Learn 10 new words",now:state.daily.words,goal:10},
+   {id:"m-grammar",label:"Complete 1 grammar lesson",now:state.daily.lessons,goal:1},
+   {id:"m-listen",label:"Complete 1 listening exercise",now:state.daily.listening,goal:1},
+   {id:"m-speak",label:"Speak 3 turns in a conversation",now:state.daily.speaking,goal:3}
+  ];
+}
+function checkMissions(){
+  missions().forEach(function(m){
+    if(m.now>=m.goal&&!state.missionsAwarded[m.id]){
+      state.missionsAwarded[m.id]=true;state.xp+=20;updateTop();
+      toast("Mission complete: "+m.label+" (+20 XP)");
+    }
+  });
+}
+function weakSkills(){
+  return SKILLS.slice().sort(function(a,b){
+    return LEVELS.indexOf(state.skillLevels[a]||"A1")-LEVELS.indexOf(state.skillLevels[b]||"A1");
+  }).slice(0,2);
+}
+function nextLesson(){
+  var order=GRAMMAR_LESSONS.slice().sort(function(a,b){return LEVELS.indexOf(a.level)-LEVELS.indexOf(b.level)});
+  for(var i=0;i<order.length;i++)if(!state.completed[order[i].id])return order[i];
+  return null;
+}
+function renderDashboard(app){
+  var mins=Math.round(state.totalMinutes+Math.min((Date.now()-lastTick)/60000,2));
+  var doneCount=Object.keys(state.completed).length;
+  var totalLessons=GRAMMAR_LESSONS.length+LISTENING.length+READING.length+WRITING_PROMPTS.length+SPEAKING.length+VOCAB_DECKS.length;
+  var nl=nextLesson();
+  var html='<p class="kicker">Welcome back</p><h2 style="font-size:29px;margin:6px 0 4px">Ready for today’s English?</h2>'+
+  '<p class="muted">Goal: '+esc(state.profile.goal||"Speak confidently")+' · '+state.profile.minutes+' min/day · '+(state.accent==="en-GB"?"British":"American")+' accent</p>'+
+  '<div class="grid stats" style="margin:18px 0">'+
+  '<div class="card"><div class="stat-num">'+state.level+'</div><div class="stat-label">CEFR level · '+LEVEL_NAMES[state.level]+'</div></div>'+
+  '<div class="card"><div class="stat-num">'+state.xp+'</div><div class="stat-label">XP points</div></div>'+
+  '<div class="card"><div class="stat-num">'+state.streak+'</div><div class="stat-label">Day streak</div></div>'+
+  '<div class="card"><div class="stat-num">'+mins+' min</div><div class="stat-label">Total learning time</div></div>'+
+  '<div class="card"><div class="stat-num">'+Object.keys(state.knownWords).length+'</div><div class="stat-label">Words learned</div></div>'+
+  '<div class="card"><div class="stat-num">'+doneCount+'/'+totalLessons+'</div><div class="stat-label">Lessons completed</div></div></div>'+
+  '<div class="card"><div class="between"><h3>Your learning path</h3><span class="tag">Course progress '+Math.round(doneCount/totalLessons*100)+'%</span></div><div class="path">';
+  LEVELS.forEach(function(lv,i){
+    var cls=lv===state.level?"current":LEVELS.indexOf(lv)<LEVELS.indexOf(state.level)?"done":"";
+    if(i>0)html+='<div class="path-line"></div>';
+    html+='<div class="path-node '+cls+'"><div class="path-dot">'+lv+'</div><span class="small muted">'+LEVEL_NAMES[lv].split("-")[0]+'</span></div>';
+  });
+  html+='</div><div class="progress"><i style="width:'+(doneCount/totalLessons*100)+'%"></i></div>';
+  if(nl)html+='<div class="between" style="margin-top:16px"><div><strong>Continue Learning</strong><p class="muted" style="margin:2px 0 0">Next: '+esc(nl.title)+' ('+nl.level+') — '+esc(nl.objective)+'</p></div>'+
+    '<button class="btn" id="continueBtn">Continue Learning</button></div>';
+  else html+='<p class="muted" style="margin-top:14px">You finished every grammar lesson in this edition. Retake the placement test to measure your new level.</p>';
+  html+='</div><div class="grid grid2" style="margin-top:16px">'+
+  '<div class="card"><h3>Today’s missions</h3>';
+  missions().forEach(function(m){
+    html+='<div class="mission"><span>'+(m.now>=m.goal?"✓ ":"")+esc(m.label)+'</span><span class="tag'+(m.now>=m.goal?" done":"")+'">'+Math.min(m.now,m.goal)+'/'+m.goal+'</span></div>';
+  });
+  html+='<p class="muted small">Each completed mission earns +20 XP.</p></div>'+
+  '<div class="card"><h3>Skills to improve</h3>';
+  weakSkills().forEach(function(s){
+    html+='<div class="skill-row"><strong>'+SKILL_LABEL[s]+'</strong><div class="progress"><i style="width:'+((LEVELS.indexOf(state.skillLevels[s])+1)/6*100)+'%"></i></div><span class="tag">'+state.skillLevels[s]+'</span></div>';
+  });
+  html+='<p class="muted">Your plan gives extra practice to these skills. Open <strong>Learn</strong> to start, or ask the <strong>Tutor</strong> anything.</p>'+
+  '<div class="row"><button class="btn small" data-go="modules">Open modules</button><button class="btn secondary small" data-go="tutor">Ask the tutor</button></div></div></div>';
+  app.innerHTML=html;
+  var cb=$("#continueBtn");if(cb)cb.addEventListener("click",function(){openGrammar(nl.id)});
+  app.querySelectorAll("[data-go]").forEach(function(b){b.addEventListener("click",function(){go(b.getAttribute("data-go"))})});
+}
+function renderModules(app){
+  var html='<p class="kicker">Learn</p><h2 style="font-size:28px;margin:6px 0 4px">Six ways to get fluent</h2>'+
+  '<p class="muted">Material is organised by CEFR level. Start near your level ('+state.level+') and move up as you complete lessons.</p>'+
+  '<div class="grid grid2" style="margin-top:18px">';
+  MODULES.forEach(function(m){
+    html+='<button class="card module-card" data-module="'+m.id+'"><span class="module-ico">'+m.ico+'</span><h3>'+m.title+'</h3><p class="muted" style="margin:0">'+m.desc+'</p></button>';
+  });
+  html+='</div>';
+  app.innerHTML=html;
+  app.querySelectorAll("[data-module]").forEach(function(b){
+    b.addEventListener("click",function(){go(b.getAttribute("data-module"))});
+  });
+}
+function lessonList(app,title,items,openFn){
+  var html=backBtn("modules")+'<h2 style="font-size:27px;margin-bottom:6px">'+title+'</h2><p class="muted">Your level: '+state.level+'. Lessons at or below it build confidence; one level above stretches you.</p><div class="grid" style="margin-top:16px">';
+  items.forEach(function(it){
+    html+='<button class="card lesson-item" data-id="'+it.id+'"><span><strong>'+esc(it.title)+'</strong><br><span class="muted small">'+esc(it.objective||it.prompt||"")+'</span></span>'+
+    '<span class="row"><span class="tag">'+it.level+'</span>'+(state.completed[it.id]?'<span class="tag done">Done ✓</span>':'')+'</span></button>';
+  });
+  html+='</div>';
+  app.innerHTML=html;wireBack(app);
+  app.querySelectorAll("[data-id]").forEach(function(b){
+    b.addEventListener("click",function(){openFn(b.getAttribute("data-id"))});
+  });
+}
+function completeLesson(id,xp,label){
+  recordActivity();
+  if(!state.completed[id]){state.completed[id]=true;addXp(xp,label)}
+  checkMissions();saveState();
+}
+/* Vocabulary flashcards with spaced repetition */
+var deckState=null;
+function renderVocab(app){
+  lessonList(app,"Vocabulary decks",VOCAB_DECKS.map(function(d){
+    return {id:d.id,level:d.level,title:d.title,objective:d.words.length+" words · flashcards with examples"};
+  }),function(id){startDeck(id)});
+}
+function startDeck(id){
+  var deck=VOCAB_DECKS.filter(function(d){return d.id===id})[0];
+  deckState={deck:deck,queue:deck.words.slice(),flipped:false,reviewed:0};
+  state.view="deck";render();
+}
+function renderDeck(app){
+  var d=deckState;
+  if(!d.queue.length){
+    completeLesson(d.deck.id,30,"Deck complete: "+d.deck.title);
+    app.innerHTML=backBtn("vocab")+'<div class="card" style="text-align:center"><h2>Deck complete</h2><p class="muted">You reviewed '+d.reviewed+' cards. Words you marked “Still learning” came back more often — that is spaced repetition working for you.</p><button class="btn" data-back="vocab">Back to decks</button></div>';
+    wireBack(app);return;
+  }
+  var w=d.queue[0];
+  var html=backBtn("vocab")+'<div class="between"><h2 style="font-size:24px">'+esc(d.deck.title)+'</h2><span class="tag">'+d.queue.length+' cards left</span></div>'+
+  '<button class="card flashcard" id="flash" style="margin-top:16px" aria-label="Flashcard, tap to flip">';
+  if(!d.flipped){
+    html+='<span class="flash-word">'+esc(w[0])+'</span><span class="muted">Tap to reveal the meaning</span>';
+  }else{
+    html+='<span class="flash-word" style="font-size:30px">'+esc(w[0])+'</span><strong style="font-size:20px">'+esc(w[1])+'</strong>'+
+    '<span class="muted">“'+esc(w[2])+'”</span>'+
+    (w[3]!=="—"?'<span class="small">Synonym: <strong>'+esc(w[3])+'</strong></span>':"")+
+    (w[4]!=="—"?'<span class="small">Antonym: <strong>'+esc(w[4])+'</strong></span>':"");
+  }
+  html+='</button><div class="row" style="margin-top:14px;justify-content:center">'+
+  '<button class="btn secondary" id="sayWord">▶ Hear it</button>';
+  if(d.flipped)html+='<button class="btn teal" id="knowBtn">I know this ✓</button><button class="btn navy" id="learnBtn">Still learning</button>';
+  html+='</div><p class="muted small" style="text-align:center">“Still learning” puts the card back near the front of the queue so you see it again soon.</p>';
+  app.innerHTML=html;wireBack(app);
+  $("#flash").addEventListener("click",function(){d.flipped=!d.flipped;render()});
+  $("#sayWord").addEventListener("click",function(e){e.stopPropagation();speak(w[0]+". "+w[2])});
+  var kb=$("#knowBtn"),lb=$("#learnBtn");
+  if(kb)kb.addEventListener("click",function(){
+    state.knownWords[w[0]]=true;state.activity.words++;state.daily.words++;d.reviewed++;d.queue.shift();d.flipped=false;addXp(2);render();
+  });
+  if(lb)lb.addEventListener("click",function(){
+    d.reviewed++;var card=d.queue.shift();
+    d.queue.splice(Math.min(3,d.queue.length),0,card);d.flipped=false;render();
+  });
+}
+/* Grammar */
+function renderGrammar(app){lessonList(app,"Grammar lessons",GRAMMAR_LESSONS,openGrammar)}
+function openGrammar(id){
+  var lesson=GRAMMAR_LESSONS.filter(function(l){return l.id===id})[0];
+  state.view="grammarLesson";state.currentLesson=lesson;render();
+}
+function renderGrammarLesson(app){
+  var l=state.currentLesson;
+  var html=backBtn("grammar")+'<p class="kicker">'+l.level+' grammar</p><h2 style="font-size:27px;margin:6px 0">'+esc(l.title)+'</h2>'+
+  '<p class="muted"><strong>Objective:</strong> '+esc(l.objective)+'</p>'+
+  '<div class="card"><h3>Explanation</h3><p>'+esc(l.explain)+'</p><h3 style="margin-top:16px">Examples</h3><ul>'+
+  l.examples.map(function(e){return '<li>'+esc(e)+' <button class="btn secondary small" data-say="'+esc(e)+'">▶</button></li>'}).join("")+
+  '</ul></div><div class="card" style="margin-top:16px"><h3>Practice</h3><div id="quizBox" style="margin-top:12px"></div></div>';
+  app.innerHTML=html;wireBack(app);
+  app.querySelectorAll("[data-say]").forEach(function(b){b.addEventListener("click",function(){speak(b.getAttribute("data-say"))})});
+  runQuiz(app,l.quiz,function(correct,total){
+    state.activity.lessons++;state.daily.lessons++;
+    completeLesson(l.id,25,"Grammar: "+l.title);
+    $("#quizBox").innerHTML='<div class="feedback good">Mini-test finished: '+correct+'/'+total+' correct.'+(correct===total?" Perfect score!":" Review the explanation above and try again any time.")+'</div><button class="btn" data-back="grammar">More grammar lessons</button>';
+    wireBack(app);
+  });
+}
+/* Listening */
+function renderListening(app){lessonList(app,"Listening exercises",LISTENING.map(function(x){return{id:x.id,level:x.level,title:x.title,objective:"Audio in your chosen accent + questions"}}),openListening)}
+function openListening(id){state.currentLesson=LISTENING.filter(function(x){return x.id===id})[0];state.view="listeningLesson";render()}
+function renderListeningLesson(app){
+  var l=state.currentLesson,rate=0.95;
+  var html=backBtn("listening")+'<p class="kicker">'+l.level+' listening</p><h2 style="font-size:27px;margin:6px 0 14px">'+esc(l.title)+'</h2>'+
+  '<div class="card" style="text-align:center"><button class="btn navy" id="playBtn">▶ Play audio</button>'+
+  '<div class="row" style="justify-content:center;margin-top:14px"><span class="muted small">Speed:</span>'+
+  [0.75,0.95,1.15].map(function(r){return '<button class="btn secondary small" data-rate="'+r+'">'+r+'×</button>'}).join("")+'</div>'+
+  '<button class="btn secondary small hidden" id="transcriptBtn" style="margin-top:14px">Show transcript</button>'+
+  '<div class="passage hidden" id="transcript" style="margin-top:14px;text-align:left">'+esc(l.script)+'</div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Comprehension</h3><div id="quizBox" style="margin-top:12px"></div></div>';
+  app.innerHTML=html;wireBack(app);
+  $("#playBtn").addEventListener("click",function(){
+    speak(l.script,rate);$("#transcriptBtn").classList.remove("hidden");
+  });
+  app.querySelectorAll("[data-rate]").forEach(function(b){
+    b.addEventListener("click",function(){rate=parseFloat(b.getAttribute("data-rate"));speak(l.script,rate)});
+  });
+  $("#transcriptBtn").addEventListener("click",function(){
+    var t=$("#transcript"),show=t.classList.contains("hidden");
+    t.classList.toggle("hidden",!show);this.textContent=show?"Hide transcript":"Show transcript";
+  });
+  runQuiz(app,l.quiz,function(correct,total){
+    state.activity.listening++;state.daily.listening++;
+    completeLesson(l.id,25,"Listening: "+l.title);
+    $("#quizBox").innerHTML='<div class="feedback good">Finished: '+correct+'/'+total+' correct. Listen once more with the transcript to catch every word.</div><button class="btn" data-back="listening">More listening</button>';
+    wireBack(app);
+  });
+}
+/* Reading */
+function renderReading(app){lessonList(app,"Reading",READING.map(function(x){return{id:x.id,level:x.level,title:x.title,objective:"Text with glossary + questions"}}),openReading)}
+function openReading(id){state.currentLesson=READING.filter(function(x){return x.id===id})[0];state.view="readingLesson";render()}
+function renderReadingLesson(app){
+  var l=state.currentLesson;
+  var html=backBtn("reading")+'<p class="kicker">'+l.level+' reading</p><h2 style="font-size:27px;margin:6px 0 14px">'+esc(l.title)+'</h2>'+
+  '<div class="passage">'+esc(l.text)+'</div>'+
+  '<div class="row" style="margin-top:12px"><button class="btn secondary small" id="readAloud">▶ Read aloud</button>'+
+  l.gloss.map(function(g){return '<span class="badge">'+esc(g[0])+' = '+esc(g[1])+'</span>'}).join("")+'</div>'+
+  '<div class="card" style="margin-top:16px"><h3>Check understanding</h3><div id="quizBox" style="margin-top:12px"></div></div>';
+  app.innerHTML=html;wireBack(app);
+  $("#readAloud").addEventListener("click",function(){speak(l.text,0.92)});
+  runQuiz(app,l.quiz,function(correct,total){
+    state.activity.reading++;
+    completeLesson(l.id,25,"Reading: "+l.title);
+    $("#quizBox").innerHTML='<div class="feedback good">Finished: '+correct+'/'+total+' correct.</div><button class="btn" data-back="reading">More reading</button>';
+    wireBack(app);
+  });
+}
+/* Writing with on-device correction */
+var CORRECTIONS=[
+ [/\byesterday i go\b/gi,"Yesterday I went","“Yesterday” is past, so “go” becomes “went”."],
+ [/\bi am go\b/gi,"I am going","After “am” use verb-ing: “I am going”."],
+ [/\bshe don't\b/gi,"she doesn't","With she/he/it use “doesn't”, not “don't”."],
+ [/\bhe don't\b/gi,"he doesn't","With she/he/it use “doesn't”, not “don't”."],
+ [/\bmore better\b/gi,"better","“Better” already means “more good” — never “more better”."],
+ [/\bi have went\b/gi,"I have gone","After “have” use the past participle “gone”."],
+ [/\binformations\b/gi,"information","“Information” is uncountable — no -s."],
+ [/\bi am interesting in\b/gi,"I am interested in","People feel “interested”; things are “interesting”."],
+ [/\bpeoples\b/gi,"people","“People” is already plural."],
+ [/\bchilds\b/gi,"children","The plural of “child” is “children”."],
+ [/\bi didn't went\b/gi,"I didn't go","After “didn't” use the base verb “go”."],
+ [/\bvery much happy\b/gi,"very happy","Say “very happy”, not “very much happy”."]
+];
+function checkWriting(text){
+  var notes=[],out=text.trim().replace(/\s+/g," ");
+  CORRECTIONS.forEach(function(c){
+    if(c[0].test(out)){out=out.replace(c[0],c[1]);notes.push(c[2])}
+    c[0].lastIndex=0;
+  });
+  out=out.replace(/\bi\b/g,"I");
+  if(out&&out[0]!==out[0].toUpperCase()){out=out[0].toUpperCase()+out.slice(1);notes.push("Start sentences with a capital letter.")}
+  if(out&&!/[.!?]$/.test(out)){out+=".";notes.push("End your text with a full stop.")}
+  var words=out?out.split(/\s+/).length:0;
+  return {improved:out,notes:notes,words:words};
+}
+function renderWriting(app){lessonList(app,"Writing practice",WRITING_PROMPTS,openWriting)}
+function openWriting(id){state.currentLesson=WRITING_PROMPTS.filter(function(x){return x.id===id})[0];state.view="writingLesson";render()}
+function renderWritingLesson(app){
+  var l=state.currentLesson;
+  var html=backBtn("writing")+'<p class="kicker">'+l.level+' writing</p><h2 style="font-size:27px;margin:6px 0">'+esc(l.title)+'</h2>'+
+  '<p class="muted">'+esc(l.prompt)+'</p>'+
+  '<div class="card"><label for="writeBox"><strong>Your text</strong></label>'+
+  '<textarea id="writeBox" placeholder="Write here in English…" style="margin-top:10px"></textarea>'+
+  '<div class="between" style="margin-top:12px"><span class="muted small" id="wordCount">0 words</span>'+
+  '<button class="btn" id="checkBtn">Check my writing</button></div>'+
+  '<div id="writeResult"></div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Example answer</h3><p class="muted" style="margin:0">'+esc(l.example)+'</p></div>';
+  app.innerHTML=html;wireBack(app);
+  var box=$("#writeBox");
+  box.addEventListener("input",function(){
+    $("#wordCount").textContent=(box.value.trim()?box.value.trim().split(/\s+/).length:0)+" words";
+  });
+  $("#checkBtn").addEventListener("click",function(){
+    if(box.value.trim().split(/\s+/).length<3){toast("Write at least a few words first.");return}
+    var r=checkWriting(box.value);
+    state.activity.writing++;
+    completeLesson(l.id,25,"Writing: "+l.title);
+    $("#writeResult").innerHTML='<div class="diff" style="margin-top:16px">'+
+    '<div><strong>Your version</strong><p>'+esc(box.value.trim())+'</p></div>'+
+    '<div class="after"><strong>Improved version</strong><p>'+esc(r.improved)+'</p></div></div>'+
+    (r.notes.length?'<div class="feedback bad"><strong>Corrections:</strong><ul style="margin:6px 0 0">'+r.notes.map(function(n){return "<li>"+esc(n)+"</li>"}).join("")+"</ul></div>"
+      :'<div class="feedback good">No common mistakes found. Well done — try adding a linking word like “because”, “however” or “then” to make it richer.</div>');
+  });
+}
+/* Speaking role-play */
+var speakState=null;
+function renderSpeaking(app){lessonList(app,"Speaking practice",SPEAKING.map(function(x){return{id:x.id,level:x.level,title:x.title,objective:"Conversation role-play, turn by turn"}}),openSpeaking)}
+function openSpeaking(id){
+  var sc=SPEAKING.filter(function(x){return x.id===id})[0];
+  speakState={sc:sc,turn:0,log:[]};
+  state.view="speakingLesson";render();
+}
+function renderSpeakingLesson(app){
+  var s=speakState;
+  var html=backBtn("speaking")+'<p class="kicker">'+s.sc.level+' speaking</p><h2 style="font-size:27px;margin:6px 0 4px">'+esc(s.sc.title)+'</h2>'+
+  '<p class="muted">Answer out loud with the microphone if your browser supports it, or type your answer. Your partner replies and the conversation continues.</p>'+
+  '<div class="card"><div class="chat" id="speakChat">';
+  s.log.forEach(function(m){html+='<div class="bubble '+(m.me?"me":"tutor")+'">'+esc(m.text)+'</div>'});
+  if(s.turn<s.sc.turns.length){
+    html+='<div class="bubble tutor">'+esc(s.sc.turns[s.turn].ask)+'</div></div>'+
+    '<p class="muted small">Hint: '+esc(s.sc.turns[s.turn].hint)+'</p>'+
+    '<div class="chat-row"><input type="text" id="speakInput" placeholder="Type your answer…" autocomplete="off">'+
+    '<button class="btn secondary" id="micBtn" aria-label="Answer with microphone">Mic</button>'+
+    '<button class="btn" id="speakSend">Send</button></div>'+
+    '<div class="row" style="margin-top:10px"><button class="btn secondary small" id="hearQ">▶ Hear the question</button><span class="muted small" id="micNote"></span></div>';
+  }else{
+    html+='<div class="bubble tutor">That was a great conversation. Well done for speaking English today!</div></div>'+
+    '<button class="btn" data-back="speaking" style="margin-top:14px">More conversations</button>';
+  }
+  html+='</div>';
+  app.innerHTML=html;wireBack(app);
+  var chat=$("#speakChat");chat.scrollTop=chat.scrollHeight;
+  if(s.turn>=s.sc.turns.length)return;
+  function submit(text){
+    if(!text.trim())return;
+    var check=checkWriting(text);
+    s.log.push({me:true,text:text.trim()});
+    s.log.push({me:false,text:s.sc.turns[s.turn].ask});
+    if(check.notes.length)s.log.push({me:false,text:"Small correction: “"+check.improved+"” — "+check.notes[0]});
+    else s.log.push({me:false,text:"Good, that sounds natural."});
+    state.activity.speaking++;state.daily.speaking++;addXp(5);
+    s.turn++;
+    if(s.turn>=s.sc.turns.length)completeLesson(s.sc.id,30,"Speaking: "+s.sc.title);
+    render();
+  }
+  $("#speakSend").addEventListener("click",function(){submit($("#speakInput").value)});
+  $("#speakInput").addEventListener("keydown",function(e){if(e.key==="Enter")submit(this.value)});
+  $("#hearQ").addEventListener("click",function(){speak(s.sc.turns[s.turn].ask)});
+  $("#micBtn").addEventListener("click",function(){
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR){$("#micNote").textContent="Speech recognition is not available in this browser — typing works just as well here.";return}
+    var rec=new SR();rec.lang=state.accent;rec.interimResults=false;
+    $("#micNote").textContent="Listening… speak now.";
+    rec.onresult=function(e){
+      var heard=e.results[0][0].transcript;
+      $("#speakInput").value=heard;
+      $("#micNote").textContent="Heard: “"+heard+"” — tap Send, or edit first.";
+    };
+    rec.onerror=function(){$("#micNote").textContent="Microphone unavailable or permission denied — you can type instead."};
+    rec.start();
+  });
+}
+/* ---------- On-device tutor (rule-based, free, no API key) ---------- */
+var DICTIONARY={hello:"مرحبا",thank:"شكرا",please:"من فضلك",friend:"صديق",house:"منزل",water:"ماء",book:"كتاب",school:"مدرسة",work:"عمل",travel:"سفر",happy:"سعيد",beautiful:"جميل",morning:"صباح",night:"ليل",food:"طعام",money:"مال",time:"وقت",love:"حب",learn:"يتعلم",speak:"يتكلم",understand:"يفهم",question:"سؤال",answer:"جواب",today:"اليوم",tomorrow:"غدا",yesterday:"أمس"};
+var GRAMMAR_HELP=[
+ [/present perfect/i,"Present perfect = have/has + past participle. Use it for experiences (“I have visited London”) and past actions with a result now (“I have lost my keys”). Since + starting point, for + duration."],
+ [/past simple|past tense/i,"Past simple is for finished past actions: “Yesterday I went to school.” Regular verbs add -ed; common irregulars: go→went, see→saw, buy→bought, have→had."],
+ [/article|a or an|\bthe\b/i,"Use a/an for one new thing (“a dog”, “an apple”), and the when both people know which one (“the dog we saw”). Jobs take a/an: “She is a teacher.”"],
+ [/conditional|\bif\b/i,"First conditional (real future): If + present simple, will + verb. “If it rains, we will stay home.” Second conditional (imaginary): If + past simple, would + verb. “If I were rich, I would travel.”"],
+ [/future|going to|will/i,"Use “going to” for plans already decided (“I am going to travel in July”) and “will” for decisions made now and promises (“I will help you”)."],
+ [/comparative|bigger|better/i,"Comparatives: short adjective + -er + than (bigger than), long adjective with more (more interesting than). Irregular: good→better→best, bad→worse→worst."],
+ [/preposition|in on at/i,"Time: at + clock time (at 7), on + day/date (on Monday), in + month/year/season (in July). Place: at a point (at school), on a surface (on the table), in an enclosed space (in the room)."],
+ [/modal|can|could|must|should/i,"Modals: can = ability, could = polite/past ability, must = obligation, should = advice, may/might = possibility. After a modal use the base verb: “She can swim.”"],
+ [/passive/i,"Passive voice = be + past participle, when the action matters more than who did it: “The bridge was built in 1990.” Add “by…” only if the doer is important."],
+ [/phrasal/i,"Phrasal verbs are verb + particle with a new meaning: look for = search, give up = quit, take off = depart. Learn them as whole phrases with an example sentence — try the B1 vocabulary deck."]
+];
+function tutorReply(msg){
+  var m=msg.trim(),low=m.toLowerCase();
+  var tr=low.match(/translate\s+(\w+)|what does\s+(\w+)\s+mean|meaning of\s+(\w+)/);
+  if(tr){
+    var w=tr[1]||tr[2]||tr[3];
+    if(DICTIONARY[w])return "“"+w+"” means “"+DICTIONARY[w]+"” in Arabic. Try using it in a sentence and I will check it.";
+    return "I don't have “"+w+"” in my built-in dictionary yet. Try a common word like “friend”, “travel” or “understand”, or ask me a grammar question.";
+  }
+  for(var i=0;i<GRAMMAR_HELP.length;i++){
+    if(GRAMMAR_HELP[i][0].test(low)&&/(explain|what|how|when|difference|help|\?)/.test(low))return GRAMMAR_HELP[i][1];
+  }
+  if(/exercise|practice|quiz|test me/.test(low)){
+    var pool=GRAMMAR_LESSONS.filter(function(l){return LEVELS.indexOf(l.level)<=LEVELS.indexOf(state.level||"A2")+1});
+    var lesson=pool[Math.floor(Math.random()*pool.length)];
+    var q=lesson.quiz[Math.floor(Math.random()*lesson.quiz.length)];
+    state.tutorPending=q;
+    return "Here is a "+lesson.level+" exercise from “"+lesson.title+"”:\n\n"+q.q+"\n"+q.o.map(function(o,idx){return (idx+1)+". "+o}).join("\n")+"\n\nReply with the number of your answer.";
+  }
+  if(state.tutorPending&&/^[1-9]$/.test(m)){
+    var q2=state.tutorPending;state.tutorPending=null;
+    var choice=parseInt(m,10)-1;
+    state.activity.answered++;
+    if(choice===q2.a){state.activity.correct++;addXp(5);return "Correct! "+q2.why+" (+5 XP) Ask me for another exercise whenever you like."}
+    return "Not quite. The correct answer is “"+q2.o[q2.a]+"”. "+q2.why;
+  }
+  if(/^(hi|hello|hey|salam)\b/.test(low))
+    return "Hello! I am your FluentPath tutor. Your level is "+(state.level||"not tested yet")+" and you are learning "+(state.accent==="en-GB"?"British":"American")+" English. Ask me to explain grammar, translate a word, correct a sentence, or give you an exercise.";
+  if(/my level|weak|improve|plan|study/.test(low)){
+    var weak=weakSkills().map(function(s){return SKILL_LABEL[s]+" ("+state.skillLevels[s]+")"}).join(" and ");
+    return "Your estimated level is "+state.level+". Your focus skills are "+weak+". Study "+state.profile.minutes+" minutes a day: one grammar lesson, ten flashcards, and one speaking conversation is a strong routine at your level.";
+  }
+  var check=checkWriting(m);
+  if(m.split(/\s+/).length>=3){
+    if(check.notes.length)
+      return "Good attempt! A more natural version is:\n\n“"+check.improved+"”\n\nWhy? "+check.notes.join(" ");
+    return "That sentence looks correct. Nice work! To stretch yourself at "+(state.level||"your level")+", try adding a reason with “because” or a contrast with “however”.";
+  }
+  return "I can explain grammar (try “explain present perfect”), translate common words (“translate friend”), correct your sentences (just write one), or give you an exercise (“give me an exercise”).";
+}
+function renderTutor(app){
+  if(!state.tutorChat.length)
+    state.tutorChat.push({me:false,text:"Hello! I am your personal English tutor — I run entirely on your device, so I am free to use. I know your level ("+state.level+"), your accent ("+(state.accent==="en-GB"?"British":"American")+"), and your weak skills. Ask me anything, or write a sentence and I will correct it."});
+  var html='<p class="kicker">AI tutor</p><h2 style="font-size:27px;margin:6px 0 4px">Ask your tutor</h2>'+
+  '<p class="muted">Grammar explanations, translations, corrections and exercises, adapted to '+state.level+'. Try: “Yesterday I go to school.”</p>'+
+  '<div class="card"><div class="chat" id="tutorChat">';
+  state.tutorChat.forEach(function(m){html+='<div class="bubble '+(m.me?"me":"tutor")+'">'+esc(m.text)+'</div>'});
+  html+='</div><div class="chat-row"><input type="text" id="tutorInput" placeholder="Ask in English…" autocomplete="off">'+
+  '<button class="btn" id="tutorSend">Send</button></div>'+
+  '<div class="row" style="margin-top:12px">'+
+  ["Explain present perfect","Give me an exercise","Translate “understand”","How can I improve?"].map(function(s){
+    return '<button class="badge" data-suggest="'+esc(s)+'">'+esc(s)+'</button>';
+  }).join("")+'</div></div>';
+  app.innerHTML=html;
+  var chat=$("#tutorChat");chat.scrollTop=chat.scrollHeight;
+  function send(text){
+    if(!text.trim())return;
+    state.tutorChat.push({me:true,text:text.trim()});
+    state.tutorChat.push({me:false,text:tutorReply(text)});
+    render();
+  }
+  $("#tutorSend").addEventListener("click",function(){send($("#tutorInput").value)});
+  $("#tutorInput").addEventListener("keydown",function(e){if(e.key==="Enter")send(this.value)});
+  app.querySelectorAll("[data-suggest]").forEach(function(b){
+    b.addEventListener("click",function(){send(b.getAttribute("data-suggest").replace(/[“”]/g,""))});
+  });
+}
+/* ---------- Progress, settings, install ---------- */
+function renderProgress(app){
+  var acc=state.activity.answered?Math.round(100*state.activity.correct/state.activity.answered):0;
+  var mins=Math.round(state.totalMinutes+Math.min((Date.now()-lastTick)/60000,2));
+  var days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  var todayIdx=(new Date().getDay()+6)%7;
+  var monday=new Date();monday.setDate(monday.getDate()-todayIdx);
+  var bars=days.map(function(d,i){
+    var dayDate=new Date(monday);dayDate.setDate(monday.getDate()+i);
+    var v=state.activityByDate[todayStr(dayDate)]||0;
+    var h=Math.max(4,Math.min(90,v*18));
+    return '<g><rect x="'+(20+i*52)+'" y="'+(110-h)+'" width="30" height="'+h+'" rx="6" fill="'+(i===todayIdx?"#6d4bd8":"#c7cdea")+'"></rect>'+
+    '<text x="'+(35+i*52)+'" y="130" text-anchor="middle" font-size="12" fill="currentColor">'+d+'</text>'+
+    '<text x="'+(35+i*52)+'" y="'+(100-h)+'" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">'+v+'</text></g>';
+  }).join("");
+  var badges=[
+    ["First steps",state.xp>=50,"Earn 50 XP"],
+    ["Word collector",Object.keys(state.knownWords).length>=10,"Learn 10 words"],
+    ["Grammar builder",state.activity.lessons>=3,"Finish 3 grammar lessons"],
+    ["Good listener",state.activity.listening>=2,"Finish 2 listening exercises"],
+    ["Conversation starter",state.activity.speaking>=4,"Speak 4 turns"],
+    ["Sharp writer",state.activity.writing>=2,"Check 2 pieces of writing"],
+    ["500 XP club",state.xp>=500,"Earn 500 XP"]
+  ];
+  var html='<p class="kicker">Progress</p><h2 style="font-size:28px;margin:6px 0 4px">Your progress at '+state.level+'</h2>'+
+  '<p class="muted">Statistics below come only from your real activity. Your progress is saved on this device, so it is still here when you come back.</p>'+
+  '<div class="grid stats" style="margin:16px 0">'+
+  '<div class="card"><div class="stat-num">'+state.xp+'</div><div class="stat-label">XP points</div></div>'+
+  '<div class="card"><div class="stat-num">'+acc+'%</div><div class="stat-label">Answer accuracy ('+state.activity.correct+'/'+state.activity.answered+')</div></div>'+
+  '<div class="card"><div class="stat-num">'+mins+' min</div><div class="stat-label">Total time learning</div></div>'+
+  '<div class="card"><div class="stat-num">'+Object.keys(state.knownWords).length+'</div><div class="stat-label">Vocabulary learned</div></div>'+
+  '<div class="card"><div class="stat-num">'+state.activity.speaking+'</div><div class="stat-label">Speaking turns</div></div>'+
+  '<div class="card"><div class="stat-num">'+Object.keys(state.completed).length+'</div><div class="stat-label">Lessons completed</div></div></div>'+
+  '<div class="grid grid2"><div class="card"><h3>Skill levels</h3>';
+  SKILLS.forEach(function(s){
+    html+='<div class="skill-row"><strong>'+SKILL_LABEL[s]+'</strong><div class="progress"><i style="width:'+((LEVELS.indexOf(state.skillLevels[s])+1)/6*100)+'%"></i></div><span class="tag">'+state.skillLevels[s]+'</span></div>';
+  });
+  html+='<p class="muted">Improve next: <strong>'+weakSkills().map(function(s){return SKILL_LABEL[s]}).join(" and ")+'</strong>. Retake the placement test after a few weeks of study to update your estimated level.</p>'+
+  '<button class="btn secondary" id="retakeBtn">Retake placement test</button></div>'+
+  '<div class="card"><h3>Weekly activity</h3><p class="muted small">Completed activities per day this week, saved on this device.</p>'+
+  '<svg viewBox="0 0 390 145" style="width:100%;height:auto" role="img" aria-label="Weekly activity chart">'+bars+'</svg></div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Achievements</h3><div class="row" style="margin-top:12px">'+
+  badges.map(function(b){
+    return '<span class="badge '+(b[1]?"earned":"locked")+'" title="'+esc(b[2])+'">'+(b[1]?"★ ":"☆ ")+esc(b[0])+'</span>';
+  }).join("")+'</div><p class="muted small">Hover or long-press a badge to see how to earn it.</p></div>';
+  app.innerHTML=html;
+  $("#retakeBtn").addEventListener("click",function(){go("testIntro")});
+}
+function downloadFile(name,content,type){
+  var blob=new Blob([content],{type:type});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400);
+}
+function installHtml(){
+  return '<div class="grid grid2">'+
+  '<div class="card"><h3>iPhone (Safari)</h3><ol class="steps">'+
+  '<li>Open this page in <strong>Safari</strong>.</li><li>Tap the <strong>Share</strong> button.</li>'+
+  '<li>Choose <strong>“Add to Home Screen”</strong>.</li><li>Tap <strong>Add</strong> — FluentPath now opens full-screen like an app.</li></ol></div>'+
+  '<div class="card"><h3>Android (Chrome)</h3><ol class="steps">'+
+  '<li>Open this page in <strong>Chrome</strong>.</li><li>Tap the <strong>⋮ menu</strong>.</li>'+
+  '<li>Choose <strong>“Install app”</strong> or <strong>“Add to Home screen”</strong>.</li><li>Confirm — the icon appears with your other apps.</li></ol>'+
+  '<p class="muted small">Chrome may also show its own Install banner — either route gives you the same home-screen app.</p></div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Publish it free with GitHub Pages</h3>'+
+  '<p class="muted">GitHub stores the code; GitHub Pages hosts it free so anyone can open the link and install it. No server and no API key are needed.</p>'+
+  '<ol class="steps"><li>Download the app file, manifest and service worker below.</li>'+
+  '<li>Create a public repository on GitHub, for example <strong>fluentpath-ai</strong>.</li>'+
+  '<li>Upload <strong>index.html</strong>, <strong>manifest.json</strong>, <strong>sw.js</strong> and the two icon files (icon-192.png, icon-512.png) to the repository root. The service worker (sw.js) must sit next to index.html so the app shell works offline.</li>'+
+  '<li>In the repository: <strong>Settings → Pages → Deploy from a branch → main</strong>.</li>'+
+  '<li>Share the Pages link — visitors install it with the steps above. After the first visit the app opens offline, and each person’s progress is saved on their own phone.</li></ol>'+
+  '<div class="row"><button class="btn" id="dlIndex">Download index.html</button>'+
+  '<button class="btn secondary" id="dlManifest">Download manifest.json</button>'+
+  '<button class="btn secondary" id="dlSw">Download sw.js</button>'+
+  '<button class="btn secondary" id="dlIcons">Download icons</button></div>'+
+  '<p class="muted small">The downloaded index.html already points at the plain file names, so upload everything to the repository root as downloaded.</p></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Does the AI cost money?</h3>'+
+  '<p class="muted">In this PWA edition, <strong>no</strong>. The tutor, corrections, placement test, lessons and speech practice all run on the phone itself — there is no AI API key and nothing to pay, for you or for anyone who installs it. The trade-off: the tutor follows built-in teaching rules, so it is less free-form than a large AI model. If you later want a conversational LLM tutor, that part would need an API key from a provider, usually paid per use (small free tiers exist but are limited).</p></div>';
+}
+function wireInstall(app){
+  $("#dlIndex").addEventListener("click",function(){
+    var html="<!doctype html>\n"+document.documentElement.outerHTML
+      .replace(/href="assets\//g,'href="').replace(/src="assets\//g,'src="');
+    downloadFile("index.html",html,"text/html");
+    toast("index.html downloaded — upload it to your GitHub repository.");
+  });
+  $("#dlManifest").addEventListener("click",function(){
+    downloadFile("manifest.json",JSON.stringify({name:"FluentPath AI",short_name:"FluentPath",description:"Learn English from A1 to C2 with an adaptive placement test, lessons, speaking practice and a personal tutor. Progress is saved on your device.",lang:"en",id:".",start_url:".",scope:".",display:"standalone",orientation:"portrait",background_color:"#101b3c",theme_color:"#101b3c",categories:["education"],icons:[{src:"icon-192.png",sizes:"192x192",type:"image/png",purpose:"any"},{src:"icon-512.png",sizes:"512x512",type:"image/png",purpose:"any"}]},null,2),"application/json");
+  });
+  $("#dlSw").addEventListener("click",function(){
+    fetch("data:application/javascript;base64,InVzZSBzdHJpY3QiOwovKiBGbHVlbnRQYXRoIEFJIHNlcnZpY2Ugd29ya2VyLgogICBQbGFjZSB0aGlzIGZpbGUgbmV4dCB0byBpbmRleC5odG1sIChyZXBvc2l0b3J5IHJvb3Qgb24gR2l0SHViIFBhZ2VzKSBzbyBpdAogICBjb250cm9scyB0aGUgd2hvbGUgYXBwLiBJdCBhbHNvIHdvcmtzIGZyb20gYXNzZXRzLyBmb3IgcHJldmlldywgd2hlcmUgaXRzCiAgIHNjb3BlIGlzIGxpbWl0ZWQgdG8gdGhhdCBmb2xkZXIuIFRoZSBhcHAgc2hlbGwgaXMgY2FjaGVkIG9uIGZpcnN0IHZpc2l0LAogICBzbyBGbHVlbnRQYXRoIG9wZW5zIG9mZmxpbmUgYWZ0ZXJ3YXJkczsgdXNlciBwcm9ncmVzcyBpdHNlbGYgaXMgc2F2ZWQKICAgc2VwYXJhdGVseSBvbiB0aGUgZGV2aWNlIGJ5IHRoZSBwYWdlLiAqLwp2YXIgQ0FDSEUgPSAiZmx1ZW50cGF0aC1zaGVsbC12MiI7CgpmdW5jdGlvbiBhcHBCYXNlKCkgewogIHZhciBzY29wZSA9IHNlbGYucmVnaXN0cmF0aW9uLnNjb3BlOwogIHJldHVybiAvXC9hc3NldHNcLyQvLnRlc3Qoc2NvcGUpID8gbmV3IFVSTCgiLi4vIiwgc2NvcGUpLmhyZWYgOiBzY29wZTsKfQoKZnVuY3Rpb24gc2hlbGxVcmxzKCkgewogIHZhciBiYXNlID0gYXBwQmFzZSgpOwogIHJldHVybiBbCiAgICBiYXNlLAogICAgYmFzZSArICJpbmRleC5odG1sIiwKICAgIGJhc2UgKyAibWFuaWZlc3QuanNvbiIsCiAgICBiYXNlICsgImFzc2V0cy9tYW5pZmVzdC5qc29uIiwKICAgIGJhc2UgKyAiaWNvbi0xOTIucG5nIiwKICAgIGJhc2UgKyAiaWNvbi01MTIucG5nIiwKICAgIGJhc2UgKyAiYXNzZXRzL2ljb24tMTkyLnBuZyIsCiAgICBiYXNlICsgImFzc2V0cy9pY29uLTUxMi5wbmciCiAgXTsKfQoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChzaGVsbFVybHMoKS5tYXAoZnVuY3Rpb24gKHVybCkgewogICAgICAgIHJldHVybiBjYWNoZS5hZGQodXJsKS5jYXRjaChmdW5jdGlvbiAoKSB7IC8qIG9wdGlvbmFsIHBhdGggdmFyaWFudCAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoa2V5KSB7CiAgICAgICAgcmV0dXJuIGtleSA9PT0gQ0FDSEUgPyBudWxsIDogY2FjaGVzLmRlbGV0ZShrZXkpOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwoKICBpZiAocmVxLm1vZGUgPT09ICJuYXZpZ2F0ZSIpIHsKICAgIC8qIEZyZXNoIHBhZ2Ugd2hlbiBvbmxpbmUsIGNhY2hlZCBzaGVsbCB3aGVuIG9mZmxpbmUuICovCiAgICBldmVudC5yZXNwb25kV2l0aCgKICAgICAgZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQoYXBwQmFzZSgpICsgImluZGV4Lmh0bWwiLCBjb3B5KTsgfSk7CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goYXBwQmFzZSgpICsgImluZGV4Lmh0bWwiKS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgICAgIHJldHVybiBjYWNoZWQgfHwgY2FjaGVzLm1hdGNoKGFwcEJhc2UoKSk7CiAgICAgICAgfSk7CiAgICAgIH0pCiAgICApOwogICAgcmV0dXJuOwogIH0KCiAgLyogQ2FjaGUtZmlyc3Qgd2l0aCBiYWNrZ3JvdW5kIHJlZnJlc2ggZm9yIGljb25zLCBtYW5pZmVzdCBhbmQgZm9udHMuICovCiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgdmFyIG5ldHdvcmsgPSBmZXRjaChyZXEpLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgICAgIGlmIChyZXMgJiYgKHJlcy5vayB8fCByZXMudHlwZSA9PT0gIm9wYXF1ZSIpKSB7CiAgICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IGNhY2hlLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK").then(function(r){return r.ok?r.text():fetch("sw.js").then(function(r2){return r2.text()})})
+    .then(function(text){
+      downloadFile("sw.js",text,"text/javascript");
+      toast("sw.js downloaded — upload it next to index.html.");
+    }).catch(function(){toast("Could not download sw.js in this browser.");});
+  });
+  $("#dlIcons").addEventListener("click",function(){
+    ["data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD90lEQVR4nO3dMVLbQBiGYZNJQwc1HAWKNLkFt6BLnY5bcIs0KbgKPSVtCs8wTLBla79dybt+ntLYwjN+59dasuWLq5u7DZT6tvYToG8CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIvJ97SdAK2+vL19vvL69r/tfLvxm6mB2dvNVrZIENI4j0/ksz8gaaBAF9RQ/6jMTqHt5BJtgFJlAfatST7IdARERUMdqjZ9kawLqVd16irfpQOKwvq6LWzRnAnXpYAo731Ud81ZrbmQmUHO/fvxZ8t9NV7L9a8VRZAK1tXA9yxNQQ43qeXy+3PenI48HTt9t1nwSUCvLz55ZR5NrnUwVEBEBNTH80ueDgIgIiIiAiAioP08P7ztvn/X2e+LOs96gCWgoRzbkSDSnwrmw1fz++7P8sbd7p8j29n27obKzsBNMoDHtDKXFxzlMoF5d395PB7HMt3xMoI7V/Zpp2dYERERAfas1hIq3Yw3UvfBDhmGCJtAgyjrIB5gJNI5Zo6jWvk9Ao/koY5nrAwloWNVb2ckaiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIjPa1nvO5QPOJGGoCqWd54wSknlUMEpB61jJIQKxlhICMnxWNEBArEhARAa0jucr4SRHQCoapZyOg5Y1Uz2a8UxmnbLB0ts4loCFfvFNgF0ZEQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEGn6kdd8PmC/za8Iso35AB3/4/uMOShpA5V3YwXqK78xpqjaBymrYPsoo6ledCRTOEqOoXxUCqvLya6hTaUAVX3gN9chxICLRIvrgzPi6Op5+yNvriwV1X8onUEE9+26ctVlOSpMj0dOVbP86EYprHnbEGohIYUAT8+PIRczE3R6fL0ueE2uoPIFmLYGtlwdgF0ZEQEQERERARM4iIFfYbGf8D5Spp6nCgCbegR+ZxcTdnh7eS57TLuppbdjrREtnGRdXN3dljyw7mZo8kBNUvgYqO6+unsGUT6Ctugth9XTnLN7G004aUMWZYfz0qMIEqvLCq6dTdXZh4cuvnn6li+j/zF1TS6d3PlBGpPIE+szlXc5Bw4A4B44DEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQER+QdekOR+QbWQhgAAAABJRU5ErkJggg==","data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAMq0lEQVR4nO3dMXocxRaG4eY+SshwjJeCAxJ2wS7IiMnYBbsgIfBWnDskvcHcZ66QxHgkV3efc/73jS1NdXK+qhrP6Jvvvv9hAyDPf85eAADnEACAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhHo4ewEAR/v86eM9/+zd+w97r+Rc33z3/Q9nrwFgX3dO/Nvm9UAAgLGWzP3nxpRAAICBdhr9jw3IgAAAoxww+h9rnQEBAIY4ePQ/1jQDAgC0d+Lof6xdBnwOAOityPTfKq3kTk4AQFdlB26Xo4ATANBS2em/1V7bYwIA9FN/wtZf4SYAQDstZuvWYZ0CAHRSf6o+Vny1AgC0UXyevqjymgUA6KHyJL2t7MoFAGig7Ay9U831CwBQXc3p+VoFn0IAgNIKzs03q/YsAgAQSgCAuqptmb9eqScSAKCoUrNyoTrPJQAAoXwbKFDRuX/TMeQvSj6cvQCAQ90zea//ps51zR6cAIBydhq7b950V1vPKk4AwHxfOWovPz7vNOAEAP38+uOfZy9hR7/88e3aX7hwo728AeceApwAoI3Zc38nayfsu/cfJp0DnACggZzRv3b7v9P+em0DTjwE+BwAVJcz/dfab7Ce/ubtKq6AoC6j/832ntEz7oKcAKCowOm/6v7nmB36qlc5MSQCABBKAKCiwO3/Kkde0Hd/M0AAoBzTn2MIADDH8Vvy1ocAAYBaYrf/yz8A3MhZ7wMLAEAoAQCGOOs2pu8tkABAIbH3P5xCAABCCQBAKAGAKtz/cDABAAglAAChBAAglAAAhBIAYIizvlCh71+GEQCAUAIAlPD7z3+fvYTTnPVlEgIAzHH8bUzf+59NAABiCQAwypFb8tbb/00AAGIJAFDFqveBj9mYr3qVE/+cgAAAA+3dgO6XPxcCAMy034yeMf03AQBKWftpgD0m9drfee6fkxQAYLK183rM3v9CAIBaln8keNXUXj79T/9r8g/nvjxwsN/++unsJXzZL9viUXuZ3W8euMM2/ldOAEA5O22NP3/6+NpR/oYfudPp2//NCQBIcx3oN0bw1C3/EwIAVPTu/YfB/5e/wvZ/cwUEEEsAgKKKbJOXq/NcAgDUVWdWrlLqiQQAIJQAAKWV2jJ/pWrPIgBAddXm5tsUfAoBABooOD1fpeb6BQDooeYMvUfZlQsA0EbZSXpD5TULANBJ5Xn6XPHVCgDQTPGpelV/nQIA9FN/ttZf4SYAQFOVJ2zltT3m20CBri5zttRXN3cZ/RdOAEBvdWZunZXcyQkAaO/0o0C70X8hAMAQp2Sg6ei/EABglMMy0Hr0XwgAMNCuGRgw+i8EABjrOqmXlGDM3L8SAGC+J7P7zh7Mm/hPCAAQZ/xkv5PPAQCEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQj2cvQCa+fXHP89eArCGAHAXcx/mEQC+wOiHqbwHwC2mPwzmBMDLjH4YzwmAF5j+kEAAAEIJAE/Z/kMIAeAfTH/IIQAAoQSA/7P9hygCABBKAABCCQD/4/4H0ggAQCgBAAglAGyb+x+IJAAAoQQAIJQAAIQSAAjy218/nb0EChEAgFACABBKACCF+x+eEACAUAIAEWz/eU4AYD7TnxcJAEAoAYDhbP/5Nw9nLwDYi9HPbU4AMJPpzxc5AcA0Rj93EgAYwtzntQQAejP3eTMB4DhGFZTiTWCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUA9nL+BMnz99vOefvXv/Ye+VABwvKwB3TvzbP6UHwAwRAXjb3P/ib1MCoLXhAVg7+l/85TIANDU2ALuO/ucvJANAOwMDcNjof/6iMgA0MioAp4z+5wuQAaCFOZ8DOH36X9VZCcANE04ABQeuowBQX/sTQMHpf1V5bQC9A1B/wtZfIRCrcQC6zNYu6wTSdA1Ar6naa7VAiJYB6DhPO64ZmK1fAPpO0r4rB0ZqFoDuM7T7+oFJOgVgxvSc8RTAAG0CMGluTnoWoK82AQBgrR4BmLdlnvdEQDsNAjB1Vk59LqCLBgEAYA/Vvw30gG3yje/s3PvVP3/66BtDgbNUD8B+7pm813/jugaYp/QV0E5j9937D6/dd7/hR+4kLcBZsk4AXznELz9uZAMz1A3A8jm7agv/7v2HtWv7/Onj7z//vfAXAtyj9BXQQmsvcLxzCwxQNABrt9h7zOu1v/OXP75d+NsA7lE0AAvtt1t3DgBaGx6AvWe0BgB9VQzAqvufY6bzqldxCwQcrGIAADjA2AAceTnjIgjoaGwAALhtZgCO35I7BADtlAtA8hcteB8YOFK5AABwjIEBOOs2xi0Q0MvAAABwDwEACCUAAKEEACCUAACEEgCAUAIAEEoAOMhvf/109hKAfxgYgLO+TCL5SyyAjgYGAIB7lAtA8hcq/P7z32cvYS/uf6CgcgFY4vjbGPc/QDszA0Aptv9Q09gAHLklt/2/wfSHssYGAIDbKgZg1fvAx2zMV73KyHeAbf+hsoezF7Cvz58+7vrfilz+/BujH+qreAJYa78Zbfr/G9MfWvjmu+9/OHsNL1s7XpefA9Yub8z9j9EPjQy/Arpaexdk7/+EuQ8d1T0BbDvM2SUNWL6qvtt/cx9aywrAxZszUG09AF+jdAC2PS9bXjV2iywDYKGU9wCeu870GyPYXT8wWPUTwDZ6Ctv+Ayea/zkAAF7UIABTt8lTnwvookEAtomzct4TAe30CAAAy7UJwKQt86RnAfpqE4Btytyc8RTAAJ0CsPWfnt3XD0zSLABb5xnad+XASP0CsPWcpB3XDMzWMgBbt3naa7VAiK4B2PpM1S7rBNI0DsDWYbbWXyEQq3cAttoTtvLaABp8G+idSn1pqNEP1Nf+BHBVZ+bWWQnADXNOAFcnHgWMfqCRgQG4ODgDRj/QztgAXByQAaMfaGp4AC52yoDRD7QWEYCrJSUw94EZsgLwxJ09MPGBkaIDAJBszucAAHgVAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAj1Xy+mUvLcZPz/AAAAAElFTkSuQmCC"].forEach(function(src){
+      var a=document.createElement("a");a.href=src;a.download=src.split("/")[1];
+      document.body.appendChild(a);a.click();a.remove();
+    });
+  });
+}
+function renderInstall(app){
+  app.innerHTML=(state.level?backBtn("settings"):backBtn("welcome"))+
+  '<p class="kicker">Install</p><h2 style="font-size:28px;margin:6px 0 14px">FluentPath on your phone</h2>'+installHtml();
+  wireBack(app);wireInstall(app);
+}
+function renderSettings(app){
+  var html='<p class="kicker">Settings</p><h2 style="font-size:28px;margin:6px 0 16px">Settings</h2>'+
+  '<div class="card"><h3>Accent</h3><p class="muted">Currently: <strong>'+(state.accent==="en-GB"?"British English":"American English")+'</strong>. This changes listening voices and pronunciation practice.</p>'+
+  '<div class="row"><button class="btn '+(state.accent==="en-GB"?"":"secondary")+'" data-accent-set="en-GB">British (GB)</button>'+
+  '<button class="btn '+(state.accent==="en-US"?"":"secondary")+'" data-accent-set="en-US">American (US)</button>'+
+  '<button class="btn secondary" id="accentSample">▶ Hear sample</button></div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Daily goal</h3><p class="muted">Currently '+state.profile.minutes+' minutes a day.</p><div class="row">'+
+  [5,15,30,60].map(function(m){return '<button class="btn '+(state.profile.minutes===m?"":"secondary")+'" data-mins="'+m+'">'+m+' min</button>'}).join("")+
+  '</div></div>'+
+  '<div class="card" style="margin-top:16px"><h3>Level &amp; progress</h3><p class="muted">Estimated level: <strong>'+state.level+" · "+LEVEL_NAMES[state.level]+'</strong>. Your profile, XP, streak, missions, vocabulary, lessons, tutor history and settings are saved automatically on this device. Retake the test to reassess, or restart from the beginning.</p>'+
+  '<div class="row"><button class="btn secondary" id="retake2">Retake placement test</button>'+
+  '<button class="btn secondary" id="restartBtn">Restart everything</button></div></div>'+
+  '<h3 style="margin:24px 0 12px">Install &amp; publish</h3>'+installHtml();
+  app.innerHTML=html;
+  app.querySelectorAll("[data-accent-set]").forEach(function(b){
+    b.addEventListener("click",function(){state.accent=b.getAttribute("data-accent-set");render()});
+  });
+  $("#accentSample").addEventListener("click",function(){
+    speak(state.accent==="en-GB"?"Hello! Lovely to meet you.":"Hi there! Great to meet you.");
+  });
+  app.querySelectorAll("[data-mins]").forEach(function(b){
+    b.addEventListener("click",function(){state.profile.minutes=parseInt(b.getAttribute("data-mins"),10);render()});
+  });
+  $("#retake2").addEventListener("click",function(){go("testIntro")});
+  $("#restartBtn").addEventListener("click",function(){
+    state.level=null;state.skillLevels={};state.skillScores={};state.xp=0;
+    state.completed={};state.knownWords={};state.missionsAwarded={};
+    state.tutorChat=[];state.tutorPending=null;state.currentLesson=null;
+    state.activity={lessons:0,words:0,listening:0,speaking:0,writing:0,reading:0,correct:0,answered:0};
+    state.streak=0;state.lastStudyDate="";state.totalMinutes=0;
+    state.daily={date:todayStr(),lessons:0,words:0,listening:0,speaking:0};
+    state.activityByDate={};state.onboardStep=0;lastTick=Date.now();
+    try{localStorage.removeItem(STORAGE_KEY)}catch(e){}
+    saveState();
+    go("welcome");
+  });
+  wireInstall(app);
+}
+/* ---------- Router ---------- */
+function render(){
+  ensureDaily();
+  var app=$("#app");
+  setNav();
+  var views={welcome:renderWelcome,onboard:renderOnboard,testIntro:renderTestIntro,test:renderTest,
+    results:renderResults,accent:renderAccent,dashboard:renderDashboard,modules:renderModules,
+    vocab:renderVocab,deck:renderDeck,grammar:renderGrammar,grammarLesson:renderGrammarLesson,
+    listening:renderListening,listeningLesson:renderListeningLesson,reading:renderReading,
+    readingLesson:renderReadingLesson,writing:renderWriting,writingLesson:renderWritingLesson,
+    speaking:renderSpeaking,speakingLesson:renderSpeakingLesson,tutor:renderTutor,
+    progress:renderProgress,settings:renderSettings,install:renderInstall};
+  (views[state.view]||renderWelcome)(app);
+  saveState();
+}
+loadState();
+ensureDaily();
+if(state.theme)document.documentElement.setAttribute("data-theme",state.theme);
+render();
+/* Service worker: in the published layout sw.js sits next to index.html
+   (repository root on GitHub Pages), so it controls the whole app shell
+   and the app works offline. The downloaded index.html points at plain
+   root file names, which is how this detects that layout; in this preview
+   the files live under assets/, so register that copy instead. */
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
+  var manifestLink=document.querySelector('link[rel="manifest"]');
+  var inAssetsLayout=manifestLink&&manifestLink.getAttribute("href").indexOf("assets/")===0;
+  navigator.serviceWorker.register(inAssetsLayout?"data:application/javascript;base64,InVzZSBzdHJpY3QiOwovKiBGbHVlbnRQYXRoIEFJIHNlcnZpY2Ugd29ya2VyLgogICBQbGFjZSB0aGlzIGZpbGUgbmV4dCB0byBpbmRleC5odG1sIChyZXBvc2l0b3J5IHJvb3Qgb24gR2l0SHViIFBhZ2VzKSBzbyBpdAogICBjb250cm9scyB0aGUgd2hvbGUgYXBwLiBJdCBhbHNvIHdvcmtzIGZyb20gYXNzZXRzLyBmb3IgcHJldmlldywgd2hlcmUgaXRzCiAgIHNjb3BlIGlzIGxpbWl0ZWQgdG8gdGhhdCBmb2xkZXIuIFRoZSBhcHAgc2hlbGwgaXMgY2FjaGVkIG9uIGZpcnN0IHZpc2l0LAogICBzbyBGbHVlbnRQYXRoIG9wZW5zIG9mZmxpbmUgYWZ0ZXJ3YXJkczsgdXNlciBwcm9ncmVzcyBpdHNlbGYgaXMgc2F2ZWQKICAgc2VwYXJhdGVseSBvbiB0aGUgZGV2aWNlIGJ5IHRoZSBwYWdlLiAqLwp2YXIgQ0FDSEUgPSAiZmx1ZW50cGF0aC1zaGVsbC12MiI7CgpmdW5jdGlvbiBhcHBCYXNlKCkgewogIHZhciBzY29wZSA9IHNlbGYucmVnaXN0cmF0aW9uLnNjb3BlOwogIHJldHVybiAvXC9hc3NldHNcLyQvLnRlc3Qoc2NvcGUpID8gbmV3IFVSTCgiLi4vIiwgc2NvcGUpLmhyZWYgOiBzY29wZTsKfQoKZnVuY3Rpb24gc2hlbGxVcmxzKCkgewogIHZhciBiYXNlID0gYXBwQmFzZSgpOwogIHJldHVybiBbCiAgICBiYXNlLAogICAgYmFzZSArICJpbmRleC5odG1sIiwKICAgIGJhc2UgKyAibWFuaWZlc3QuanNvbiIsCiAgICBiYXNlICsgImFzc2V0cy9tYW5pZmVzdC5qc29uIiwKICAgIGJhc2UgKyAiaWNvbi0xOTIucG5nIiwKICAgIGJhc2UgKyAiaWNvbi01MTIucG5nIiwKICAgIGJhc2UgKyAiYXNzZXRzL2ljb24tMTkyLnBuZyIsCiAgICBiYXNlICsgImFzc2V0cy9pY29uLTUxMi5wbmciCiAgXTsKfQoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChzaGVsbFVybHMoKS5tYXAoZnVuY3Rpb24gKHVybCkgewogICAgICAgIHJldHVybiBjYWNoZS5hZGQodXJsKS5jYXRjaChmdW5jdGlvbiAoKSB7IC8qIG9wdGlvbmFsIHBhdGggdmFyaWFudCAqLyB9KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKGZ1bmN0aW9uIChrZXlzKSB7CiAgICAgIHJldHVybiBQcm9taXNlLmFsbChrZXlzLm1hcChmdW5jdGlvbiAoa2V5KSB7CiAgICAgICAgcmV0dXJuIGtleSA9PT0gQ0FDSEUgPyBudWxsIDogY2FjaGVzLmRlbGV0ZShrZXkpOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIGZ1bmN0aW9uIChldmVudCkgewogIHZhciByZXEgPSBldmVudC5yZXF1ZXN0OwogIGlmIChyZXEubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwoKICBpZiAocmVxLm1vZGUgPT09ICJuYXZpZ2F0ZSIpIHsKICAgIC8qIEZyZXNoIHBhZ2Ugd2hlbiBvbmxpbmUsIGNhY2hlZCBzaGVsbCB3aGVuIG9mZmxpbmUuICovCiAgICBldmVudC5yZXNwb25kV2l0aCgKICAgICAgZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQoYXBwQmFzZSgpICsgImluZGV4Lmh0bWwiLCBjb3B5KTsgfSk7CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goYXBwQmFzZSgpICsgImluZGV4Lmh0bWwiKS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgICAgIHJldHVybiBjYWNoZWQgfHwgY2FjaGVzLm1hdGNoKGFwcEJhc2UoKSk7CiAgICAgICAgfSk7CiAgICAgIH0pCiAgICApOwogICAgcmV0dXJuOwogIH0KCiAgLyogQ2FjaGUtZmlyc3Qgd2l0aCBiYWNrZ3JvdW5kIHJlZnJlc2ggZm9yIGljb25zLCBtYW5pZmVzdCBhbmQgZm9udHMuICovCiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgdmFyIG5ldHdvcmsgPSBmZXRjaChyZXEpLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgICAgIGlmIChyZXMgJiYgKHJlcy5vayB8fCByZXMudHlwZSA9PT0gIm9wYXF1ZSIpKSB7CiAgICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IGNhY2hlLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgcmV0dXJuIGNhY2hlZCB8fCBuZXR3b3JrOwogICAgfSkKICApOwp9KTsK":"sw.js")
+    .catch(function(){/* offline mode unavailable here; app still runs */});
+}
+</script>
+</body>
+</html>
