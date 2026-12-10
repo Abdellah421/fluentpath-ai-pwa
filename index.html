@@ -292,18 +292,35 @@ function updateTop(){
   if(state.level){lv.textContent=state.level+" · "+LEVEL_NAMES[state.level];lv.classList.remove("hidden")}
   xp.textContent="✦ "+state.xp+" XP";xp.classList.toggle("hidden",!state.level);
 }
+var cachedVoices=[];
+function loadVoices(){try{cachedVoices=speechSynthesis.getVoices()||[]}catch(e){cachedVoices=[]}}
+if("speechSynthesis" in window){
+  loadVoices();
+  if("onvoiceschanged" in speechSynthesis)speechSynthesis.onvoiceschanged=loadVoices;
+}
+function pickVoice(){
+  var vs=cachedVoices.length?cachedVoices:(("speechSynthesis" in window)?speechSynthesis.getVoices():[]);
+  return vs.filter(function(x){return x.lang&&x.lang.replace("_","-").indexOf(state.accent)===0})[0]
+      ||vs.filter(function(x){return x.lang&&x.lang.indexOf("en")===0})[0]
+      ||null;
+}
 function speak(text,rate){
   if(!("speechSynthesis" in window)){toast("Audio is not available in this browser.");return}
-  speechSynthesis.cancel();
   var u=new SpeechSynthesisUtterance(text);
   u.lang=state.accent;u.rate=rate||0.95;
-  var voices=speechSynthesis.getVoices();
-  var v=voices.filter(function(x){return x.lang&&x.lang.replace("_","-").indexOf(state.accent)===0})[0]
-      ||voices.filter(function(x){return x.lang&&x.lang.indexOf("en")===0})[0];
+  var v=pickVoice();
   if(v)u.voice=v;
-  speechSynthesis.speak(u);
+  u.onerror=function(){toast("Audio could not play on this phone. Check the volume and try again.")};
+  if(speechSynthesis.paused)speechSynthesis.resume();
+  /* Chrome on Android drops an utterance spoken in the same tick as cancel(),
+     so when something is already playing, cancel first and speak after a short delay. */
+  if(speechSynthesis.speaking||speechSynthesis.pending){
+    speechSynthesis.cancel();
+    setTimeout(function(){speechSynthesis.speak(u)},80);
+  }else{
+    speechSynthesis.speak(u);
+  }
 }
-if("speechSynthesis" in window)speechSynthesis.getVoices();
 $("#themeBtn").addEventListener("click",function(){
   var cur=document.documentElement.getAttribute("data-theme");
   var dark=cur?cur==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
